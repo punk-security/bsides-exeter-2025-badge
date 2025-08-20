@@ -1,0 +1,1902 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.6.2">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="25" unitdist="mil" unit="mil" style="lines" multiple="1" display="no" altdistance="5" altunitdist="mil" altunit="mil"/>
+<layers>
+<layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="no" active="yes"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="no" active="yes"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="no" active="yes"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="no" active="yes"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="no" active="yes"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="no" active="yes"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="no" active="yes"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="no" active="yes"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="no" active="yes"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="no" active="yes"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="no" active="yes"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="no" active="yes"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="no" active="yes"/>
+<layer number="29" name="tStop" color="7" fill="3" visible="yes" active="yes"/>
+<layer number="30" name="bStop" color="7" fill="6" visible="no" active="yes"/>
+<layer number="31" name="tCream" color="7" fill="4" visible="no" active="yes"/>
+<layer number="32" name="bCream" color="7" fill="5" visible="no" active="yes"/>
+<layer number="33" name="tFinish" color="6" fill="3" visible="no" active="yes"/>
+<layer number="34" name="bFinish" color="6" fill="6" visible="no" active="yes"/>
+<layer number="35" name="tGlue" color="7" fill="4" visible="no" active="yes"/>
+<layer number="36" name="bGlue" color="7" fill="5" visible="no" active="yes"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="39" name="tKeepout" color="4" fill="11" visible="no" active="yes"/>
+<layer number="40" name="bKeepout" color="1" fill="11" visible="no" active="yes"/>
+<layer number="41" name="tRestrict" color="4" fill="10" visible="no" active="yes"/>
+<layer number="42" name="bRestrict" color="1" fill="10" visible="no" active="yes"/>
+<layer number="43" name="vRestrict" color="2" fill="10" visible="no" active="yes"/>
+<layer number="44" name="Drills" color="7" fill="1" visible="no" active="yes"/>
+<layer number="45" name="Holes" color="7" fill="1" visible="no" active="yes"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="yes"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="yes"/>
+<layer number="48" name="Document" color="7" fill="1" visible="no" active="yes"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="no" active="yes"/>
+<layer number="50" name="dxf" color="7" fill="1" visible="no" active="no"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="no" active="yes"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="no" active="yes"/>
+<layer number="53" name="tGND_GNDA" color="7" fill="9" visible="no" active="no"/>
+<layer number="54" name="bGND_GNDA" color="1" fill="9" visible="no" active="no"/>
+<layer number="56" name="wert" color="7" fill="1" visible="no" active="no"/>
+<layer number="57" name="tCAD" color="7" fill="1" visible="no" active="no"/>
+<layer number="59" name="tCarbon" color="7" fill="1" visible="no" active="no"/>
+<layer number="60" name="bCarbon" color="7" fill="1" visible="no" active="no"/>
+<layer number="88" name="SimResults" color="9" fill="1" visible="no" active="no"/>
+<layer number="89" name="SimProbes" color="9" fill="1" visible="no" active="no"/>
+<layer number="90" name="Modules" color="5" fill="1" visible="no" active="no"/>
+<layer number="91" name="Nets" color="2" fill="1" visible="no" active="no"/>
+<layer number="92" name="Busses" color="1" fill="1" visible="no" active="no"/>
+<layer number="93" name="Pins" color="2" fill="1" visible="no" active="no"/>
+<layer number="94" name="Symbols" color="4" fill="1" visible="no" active="no"/>
+<layer number="95" name="Names" color="7" fill="1" visible="no" active="no"/>
+<layer number="96" name="Values" color="7" fill="1" visible="no" active="no"/>
+<layer number="97" name="Info" color="7" fill="1" visible="no" active="no"/>
+<layer number="98" name="Guide" color="6" fill="1" visible="no" active="no"/>
+<layer number="99" name="SpiceOrder" color="7" fill="1" visible="no" active="no"/>
+<layer number="100" name="Muster" color="7" fill="1" visible="no" active="no"/>
+<layer number="101" name="Patch_Top" color="12" fill="4" visible="no" active="yes"/>
+<layer number="102" name="Vscore" color="7" fill="1" visible="no" active="yes"/>
+<layer number="103" name="fp3" color="7" fill="1" visible="no" active="yes"/>
+<layer number="104" name="Name" color="7" fill="1" visible="no" active="yes"/>
+<layer number="105" name="Beschreib" color="9" fill="1" visible="no" active="yes"/>
+<layer number="106" name="BGA-Top" color="4" fill="1" visible="no" active="yes"/>
+<layer number="107" name="BD-Top" color="5" fill="1" visible="no" active="yes"/>
+<layer number="108" name="fp8" color="7" fill="1" visible="no" active="yes"/>
+<layer number="109" name="fp9" color="7" fill="1" visible="no" active="yes"/>
+<layer number="110" name="fp0" color="7" fill="1" visible="no" active="yes"/>
+<layer number="111" name="LPC17xx" color="7" fill="1" visible="no" active="yes"/>
+<layer number="112" name="tSilk" color="7" fill="1" visible="no" active="yes"/>
+<layer number="113" name="ReferenceLS" color="7" fill="1" visible="no" active="no"/>
+<layer number="116" name="Patch_BOT" color="9" fill="4" visible="no" active="yes"/>
+<layer number="118" name="Rect_Pads" color="7" fill="1" visible="no" active="no"/>
+<layer number="121" name="_tsilk" color="7" fill="1" visible="no" active="yes"/>
+<layer number="122" name="_bsilk" color="7" fill="1" visible="no" active="yes"/>
+<layer number="123" name="tTestmark" color="7" fill="1" visible="no" active="yes"/>
+<layer number="124" name="bTestmark" color="7" fill="1" visible="no" active="yes"/>
+<layer number="125" name="_tNames" color="7" fill="1" visible="no" active="yes"/>
+<layer number="126" name="_bNames" color="7" fill="1" visible="no" active="yes"/>
+<layer number="127" name="_tValues" color="7" fill="1" visible="no" active="yes"/>
+<layer number="128" name="_bValues" color="7" fill="1" visible="no" active="yes"/>
+<layer number="129" name="Mask" color="7" fill="1" visible="no" active="yes"/>
+<layer number="131" name="tAdjust" color="7" fill="1" visible="no" active="yes"/>
+<layer number="132" name="bAdjust" color="7" fill="1" visible="no" active="yes"/>
+<layer number="144" name="Drill_legend" color="7" fill="1" visible="no" active="yes"/>
+<layer number="150" name="Notes" color="7" fill="1" visible="no" active="yes"/>
+<layer number="151" name="HeatSink" color="7" fill="1" visible="no" active="yes"/>
+<layer number="152" name="_bDocu" color="7" fill="1" visible="no" active="yes"/>
+<layer number="153" name="FabDoc1" color="6" fill="1" visible="no" active="no"/>
+<layer number="154" name="FabDoc2" color="2" fill="1" visible="no" active="no"/>
+<layer number="155" name="FabDoc3" color="7" fill="15" visible="no" active="no"/>
+<layer number="199" name="Contour" color="7" fill="1" visible="no" active="yes"/>
+<layer number="200" name="200bmp" color="1" fill="10" visible="no" active="yes"/>
+<layer number="201" name="201bmp" color="2" fill="1" visible="no" active="no"/>
+<layer number="202" name="202bmp" color="3" fill="1" visible="no" active="no"/>
+<layer number="203" name="203bmp" color="4" fill="10" visible="no" active="yes"/>
+<layer number="204" name="204bmp" color="5" fill="10" visible="no" active="yes"/>
+<layer number="205" name="205bmp" color="6" fill="10" visible="no" active="yes"/>
+<layer number="206" name="206bmp" color="7" fill="10" visible="no" active="yes"/>
+<layer number="207" name="207bmp" color="8" fill="10" visible="no" active="yes"/>
+<layer number="208" name="208bmp" color="9" fill="10" visible="no" active="yes"/>
+<layer number="209" name="209bmp" color="7" fill="1" visible="no" active="yes"/>
+<layer number="210" name="210bmp" color="7" fill="1" visible="no" active="yes"/>
+<layer number="211" name="211bmp" color="7" fill="1" visible="no" active="yes"/>
+<layer number="212" name="212bmp" color="7" fill="1" visible="no" active="yes"/>
+<layer number="213" name="213bmp" color="7" fill="1" visible="no" active="yes"/>
+<layer number="214" name="214bmp" color="7" fill="1" visible="no" active="yes"/>
+<layer number="215" name="215bmp" color="7" fill="1" visible="no" active="yes"/>
+<layer number="216" name="216bmp" color="7" fill="1" visible="no" active="yes"/>
+<layer number="217" name="217bmp" color="18" fill="1" visible="no" active="no"/>
+<layer number="218" name="218bmp" color="19" fill="1" visible="no" active="no"/>
+<layer number="219" name="219bmp" color="20" fill="1" visible="no" active="no"/>
+<layer number="220" name="220bmp" color="21" fill="1" visible="no" active="no"/>
+<layer number="221" name="221bmp" color="22" fill="1" visible="no" active="no"/>
+<layer number="222" name="222bmp" color="23" fill="1" visible="no" active="no"/>
+<layer number="223" name="223bmp" color="24" fill="1" visible="no" active="no"/>
+<layer number="224" name="224bmp" color="25" fill="1" visible="no" active="no"/>
+<layer number="225" name="225bmp" color="7" fill="1" visible="no" active="yes"/>
+<layer number="226" name="226bmp" color="7" fill="1" visible="no" active="yes"/>
+<layer number="227" name="227bmp" color="7" fill="1" visible="no" active="yes"/>
+<layer number="228" name="228bmp" color="7" fill="1" visible="no" active="yes"/>
+<layer number="229" name="229bmp" color="7" fill="1" visible="no" active="yes"/>
+<layer number="230" name="230bmp" color="7" fill="1" visible="no" active="yes"/>
+<layer number="231" name="Eagle3D_PG1" color="7" fill="1" visible="no" active="no"/>
+<layer number="232" name="Eagle3D_PG2" color="7" fill="1" visible="no" active="no"/>
+<layer number="233" name="Eagle3D_PG3" color="7" fill="1" visible="no" active="no"/>
+<layer number="248" name="Housing" color="7" fill="1" visible="no" active="yes"/>
+<layer number="249" name="Edge" color="7" fill="1" visible="no" active="yes"/>
+<layer number="250" name="Descript" color="7" fill="1" visible="no" active="no"/>
+<layer number="251" name="SMDround" color="7" fill="1" visible="no" active="no"/>
+<layer number="254" name="cooling" color="7" fill="1" visible="no" active="yes"/>
+<layer number="255" name="routoute" color="7" fill="1" visible="no" active="yes"/>
+</layers>
+<board>
+<plain>
+<wire x1="-10.344540625" y1="40.64311875" x2="-10.923490625" y2="40.733390625" width="0.001" layer="20"/>
+<wire x1="-10.923490625" y1="40.733390625" x2="-10.84525" y2="41.394009375" width="0.001" layer="20"/>
+<wire x1="-10.84525" y1="41.394009375" x2="-10.71156875" y2="41.962" width="0.001" layer="20"/>
+<wire x1="-10.71156875" y1="41.962" x2="-10.46341875" y2="42.33868125" width="0.001" layer="20"/>
+<wire x1="-10.46341875" y1="42.33868125" x2="-10.295359375" y2="42.566090625" width="0.001" layer="20"/>
+<wire x1="-10.295359375" y1="42.566090625" x2="-10.146759375" y2="42.96735" width="0.001" layer="20"/>
+<wire x1="-10.146759375" y1="42.96735" x2="-9.78766875" y2="44.714159375" width="0.001" layer="20"/>
+<wire x1="-9.78766875" y1="44.714159375" x2="-9.57626875" y2="46.01145" width="0.001" layer="20"/>
+<wire x1="-9.57626875" y1="46.01145" x2="-9.52393125" y2="46.760190625" width="0.001" layer="20"/>
+<wire x1="-9.52393125" y1="46.760190625" x2="-9.63886875" y2="47.10406875" width="0.001" layer="20"/>
+<wire x1="-9.63886875" y1="47.10406875" x2="-9.929309375" y2="47.18676875" width="0.001" layer="20"/>
+<wire x1="-9.929309375" y1="47.18676875" x2="-10.0251" y2="47.21773125" width="0.001" layer="20"/>
+<wire x1="-10.0251" y1="47.21773125" x2="-10.07226875" y2="47.332709375" width="0.001" layer="20"/>
+<wire x1="-10.07226875" y1="47.332709375" x2="-10.04006875" y2="47.94745" width="0.001" layer="20"/>
+<wire x1="-10.04006875" y1="47.94745" x2="-9.87811875" y2="49.0897" width="0.001" layer="20"/>
+<wire x1="-9.87811875" y1="49.0897" x2="-9.802890625" y2="49.47128125" width="0.001" layer="20"/>
+<wire x1="-9.802890625" y1="49.47128125" x2="-6.87381875" y2="49.42043125" width="0.001" layer="20"/>
+<wire x1="-6.87381875" y1="49.42043125" x2="-3.944740625" y2="49.369590625" width="0.001" layer="20"/>
+<wire x1="-3.944740625" y1="49.369590625" x2="-3.903290625" y2="49.79961875" width="0.001" layer="20"/>
+<wire x1="-3.903290625" y1="49.79961875" x2="-3.93651875" y2="50.178390625" width="0.001" layer="20"/>
+<wire x1="-3.93651875" y1="50.178390625" x2="-4.23403125" y2="50.375759375" width="0.001" layer="20"/>
+<wire x1="-4.23403125" y1="50.375759375" x2="-4.606209375" y2="50.521859375" width="0.001" layer="20"/>
+<wire x1="-4.606209375" y1="50.521859375" x2="-4.209340625" y2="50.700240625" width="0.001" layer="20"/>
+<wire x1="-4.209340625" y1="50.700240625" x2="-2.075159375" y2="51.65705" width="0.001" layer="20"/>
+<wire x1="-2.075159375" y1="51.65705" x2="1.31975" y2="53.36685" width="0.001" layer="20"/>
+<wire x1="1.31975" y1="53.36685" x2="4.521890625" y2="55.1918" width="0.001" layer="20"/>
+<wire x1="4.521890625" y1="55.1918" x2="5.910059375" y2="56.064109375" width="0.001" layer="20"/>
+<wire x1="5.910059375" y1="56.064109375" x2="7.29048125" y2="56.9692" width="0.001" layer="20"/>
+<wire x1="7.29048125" y1="56.9692" x2="8.705509375" y2="57.99391875" width="0.001" layer="20"/>
+<wire x1="8.705509375" y1="57.99391875" x2="11.51975" y2="60.296809375" width="0.001" layer="20"/>
+<wire x1="11.51975" y1="60.296809375" x2="14.11365" y2="62.761940625" width="0.001" layer="20"/>
+<wire x1="14.11365" y1="62.761940625" x2="15.253240625" y2="63.98945" width="0.001" layer="20"/>
+<wire x1="15.253240625" y1="63.98945" x2="16.248059375" y2="65.178459375" width="0.001" layer="20"/>
+<wire x1="16.248059375" y1="65.178459375" x2="17.87675" y2="67.464890625" width="0.001" layer="20"/>
+<wire x1="17.87675" y1="67.464890625" x2="18.496290625" y2="68.453390625" width="0.001" layer="20"/>
+<wire x1="18.496290625" y1="68.453390625" x2="18.74325" y2="68.969959375" width="0.001" layer="20"/>
+<wire x1="18.74325" y1="68.969959375" x2="19.01326875" y2="69.454809375" width="0.001" layer="20"/>
+<wire x1="19.01326875" y1="69.454809375" x2="19.32168125" y2="70.019409375" width="0.001" layer="20"/>
+<wire x1="19.32168125" y1="70.019409375" x2="19.683990625" y2="70.894790625" width="0.001" layer="20"/>
+<wire x1="19.683990625" y1="70.894790625" x2="20.034940625" y2="72.247490625" width="0.001" layer="20"/>
+<wire x1="20.034940625" y1="72.247490625" x2="20.27965" y2="74.093759375" width="0.001" layer="20"/>
+<wire x1="20.27965" y1="74.093759375" x2="20.418140625" y2="76.433740625" width="0.001" layer="20"/>
+<wire x1="20.418140625" y1="76.433740625" x2="20.45041875" y2="79.267540625" width="0.001" layer="20"/>
+<wire x1="20.45041875" y1="79.267540625" x2="20.41693125" y2="81.39973125" width="0.001" layer="20"/>
+<wire x1="20.41693125" y1="81.39973125" x2="20.328990625" y2="82.77926875" width="0.001" layer="20"/>
+<wire x1="20.328990625" y1="82.77926875" x2="20.152490625" y2="83.7032" width="0.001" layer="20"/>
+<wire x1="20.152490625" y1="83.7032" x2="19.853340625" y2="84.468590625" width="0.001" layer="20"/>
+<wire x1="19.853340625" y1="84.468590625" x2="19.40863125" y2="85.55138125" width="0.001" layer="20"/>
+<wire x1="19.40863125" y1="85.55138125" x2="19.263240625" y2="85.825340625" width="0.001" layer="20"/>
+<wire x1="19.263240625" y1="85.825340625" x2="19.000840625" y2="86.032409375" width="0.001" layer="20"/>
+<wire x1="19.000840625" y1="86.032409375" x2="18.63758125" y2="86.163840625" width="0.001" layer="20"/>
+<wire x1="18.63758125" y1="86.163840625" x2="18.18961875" y2="86.210890625" width="0.001" layer="20"/>
+<wire x1="18.18961875" y1="86.210890625" x2="17.6915" y2="86.248490625" width="0.001" layer="20"/>
+<wire x1="17.6915" y1="86.248490625" x2="17.337809375" y2="86.352540625" width="0.001" layer="20"/>
+<wire x1="17.337809375" y1="86.352540625" x2="17.1415" y2="86.51673125" width="0.001" layer="20"/>
+<wire x1="17.1415" y1="86.51673125" x2="17.11551875" y2="86.73475" width="0.001" layer="20"/>
+<wire x1="17.11551875" y1="86.73475" x2="17.17878125" y2="86.91786875" width="0.001" layer="20"/>
+<wire x1="17.17878125" y1="86.91786875" x2="17.29736875" y2="86.98801875" width="0.001" layer="20"/>
+<wire x1="17.29736875" y1="86.98801875" x2="18.03351875" y2="86.82048125" width="0.001" layer="20"/>
+<wire x1="18.03351875" y1="86.82048125" x2="19.93386875" y2="86.350040625" width="0.001" layer="20"/>
+<wire x1="19.93386875" y1="86.350040625" x2="22.24896875" y2="85.80738125" width="0.001" layer="20"/>
+<wire x1="22.24896875" y1="85.80738125" x2="24.894809375" y2="85.23213125" width="0.001" layer="20"/>
+<wire x1="24.894809375" y1="85.23213125" x2="27.40835" y2="84.698759375" width="0.001" layer="20"/>
+<wire x1="27.40835" y1="84.698759375" x2="28.9297" y2="84.35945" width="0.001" layer="20"/>
+<wire x1="28.9297" y1="84.35945" x2="30.953090625" y2="83.89358125" width="0.001" layer="20"/>
+<wire x1="30.953090625" y1="83.89358125" x2="32.066790625" y2="83.66346875" width="0.001" layer="20"/>
+<wire x1="32.066790625" y1="83.66346875" x2="32.73903125" y2="83.59186875" width="0.001" layer="20"/>
+<wire x1="32.73903125" y1="83.59186875" x2="32.94433125" y2="83.6345" width="0.001" layer="20"/>
+<wire x1="32.94433125" y1="83.6345" x2="33.05513125" y2="83.767959375" width="0.001" layer="20"/>
+<wire x1="33.05513125" y1="83.767959375" x2="33.13503125" y2="84.70663125" width="0.001" layer="20"/>
+<wire x1="33.13503125" y1="84.70663125" x2="33.17318125" y2="85.7801" width="0.001" layer="20"/>
+<wire x1="33.17318125" y1="85.7801" x2="34.12723125" y2="85.912640625" width="0.001" layer="20"/>
+<wire x1="34.12723125" y1="85.912640625" x2="35.129959375" y2="86.003159375" width="0.001" layer="20"/>
+<wire x1="35.129959375" y1="86.003159375" x2="35.2481" y2="84.495609375" width="0.001" layer="20"/>
+<wire x1="35.2481" y1="84.495609375" x2="35.33646875" y2="83.43628125" width="0.001" layer="20"/>
+<wire x1="35.33646875" y1="83.43628125" x2="35.451409375" y2="82.94735" width="0.001" layer="20"/>
+<wire x1="35.451409375" y1="82.94735" x2="37.852040625" y2="82.37465" width="0.001" layer="20"/>
+<wire x1="37.852040625" y1="82.37465" x2="44.077109375" y2="81.04131875" width="0.001" layer="20"/>
+<wire x1="44.077109375" y1="81.04131875" x2="47.71513125" y2="80.261690625" width="0.001" layer="20"/>
+<wire x1="47.71513125" y1="80.261690625" x2="48.70731875" y2="80.039259375" width="0.001" layer="20"/>
+<wire x1="48.70731875" y1="80.039259375" x2="49.1409" y2="79.88545" width="0.001" layer="20"/>
+<wire x1="49.1409" y1="79.88545" x2="49.28161875" y2="79.598259375" width="0.001" layer="20"/>
+<wire x1="49.28161875" y1="79.598259375" x2="49.37191875" y2="79.29926875" width="0.001" layer="20"/>
+<wire x1="49.37191875" y1="79.29926875" x2="49.525640625" y2="79.04485" width="0.001" layer="20"/>
+<wire x1="49.525640625" y1="79.04485" x2="50.06173125" y2="78.64398125" width="0.001" layer="20"/>
+<wire x1="50.06173125" y1="78.64398125" x2="51.01001875" y2="78.05871875" width="0.001" layer="20"/>
+<wire x1="51.01001875" y1="78.05871875" x2="52.77443125" y2="77.138340625" width="0.001" layer="20"/>
+<wire x1="52.77443125" y1="77.138340625" x2="55.18818125" y2="76.54528125" width="0.001" layer="20"/>
+<wire x1="55.18818125" y1="76.54528125" x2="57.41673125" y2="76.15866875" width="0.001" layer="20"/>
+<wire x1="57.41673125" y1="76.15866875" x2="57.758709375" y2="76.12228125" width="0.001" layer="20"/>
+<wire x1="57.758709375" y1="76.12228125" x2="57.97435" y2="76.03478125" width="0.001" layer="20"/>
+<wire x1="57.97435" y1="76.03478125" x2="58.65746875" y2="75.81058125" width="0.001" layer="20"/>
+<wire x1="58.65746875" y1="75.81058125" x2="60.01593125" y2="75.494790625" width="0.001" layer="20"/>
+<wire x1="60.01593125" y1="75.494790625" x2="61.4202" y2="75.221609375" width="0.001" layer="20"/>
+<wire x1="61.4202" y1="75.221609375" x2="62.24075" y2="75.125259375" width="0.001" layer="20"/>
+<wire x1="62.24075" y1="75.125259375" x2="62.43155" y2="75.166609375" width="0.001" layer="20"/>
+<wire x1="62.43155" y1="75.166609375" x2="62.552040625" y2="75.26148125" width="0.001" layer="20"/>
+<wire x1="62.552040625" y1="75.26148125" x2="62.687359375" y2="75.7618" width="0.001" layer="20"/>
+<wire x1="62.687359375" y1="75.7618" x2="62.78658125" y2="77.463240625" width="0.001" layer="20"/>
+<wire x1="62.78658125" y1="77.463240625" x2="62.79638125" y2="78.56936875" width="0.001" layer="20"/>
+<wire x1="62.79638125" y1="78.56936875" x2="63.29248125" y2="78.48145" width="0.001" layer="20"/>
+<wire x1="63.29248125" y1="78.48145" x2="63.87735" y2="78.368190625" width="0.001" layer="20"/>
+<wire x1="63.87735" y1="78.368190625" x2="64.04908125" y2="78.284959375" width="0.001" layer="20"/>
+<wire x1="64.04908125" y1="78.284959375" x2="64.158709375" y2="78.14445" width="0.001" layer="20"/>
+<wire x1="64.158709375" y1="78.14445" x2="64.24673125" y2="77.573059375" width="0.001" layer="20"/>
+<wire x1="64.24673125" y1="77.573059375" x2="64.251590625" y2="76.416859375" width="0.001" layer="20"/>
+<wire x1="64.251590625" y1="76.416859375" x2="64.291290625" y2="74.81221875" width="0.001" layer="20"/>
+<wire x1="64.291290625" y1="74.81221875" x2="64.37996875" y2="74.580040625" width="0.001" layer="20"/>
+<wire x1="64.37996875" y1="74.580040625" x2="64.549240625" y2="74.504990625" width="0.001" layer="20"/>
+<wire x1="64.549240625" y1="74.504990625" x2="68.20791875" y2="73.7051" width="0.001" layer="20"/>
+<wire x1="68.20791875" y1="73.7051" x2="70.670390625" y2="73.248259375" width="0.001" layer="20"/>
+<wire x1="70.670390625" y1="73.248259375" x2="70.995059375" y2="73.21191875" width="0.001" layer="20"/>
+<wire x1="70.995059375" y1="73.21191875" x2="71.2035" y2="73.124559375" width="0.001" layer="20"/>
+<wire x1="71.2035" y1="73.124559375" x2="73.2474" y2="72.6084" width="0.001" layer="20"/>
+<wire x1="73.2474" y1="72.6084" x2="75.36406875" y2="72.132609375" width="0.001" layer="20"/>
+<wire x1="75.36406875" y1="72.132609375" x2="75.670390625" y2="71.876959375" width="0.001" layer="20"/>
+<wire x1="75.670390625" y1="71.876959375" x2="76.00541875" y2="71.37361875" width="0.001" layer="20"/>
+<wire x1="76.00541875" y1="71.37361875" x2="76.3491" y2="70.658640625" width="0.001" layer="20"/>
+<wire x1="76.3491" y1="70.658640625" x2="76.68133125" y2="69.76806875" width="0.001" layer="20"/>
+<wire x1="76.68133125" y1="69.76806875" x2="76.939090625" y2="69.0171" width="0.001" layer="20"/>
+<wire x1="76.939090625" y1="69.0171" x2="77.14066875" y2="68.59163125" width="0.001" layer="20"/>
+<wire x1="77.14066875" y1="68.59163125" x2="77.385559375" y2="68.34096875" width="0.001" layer="20"/>
+<wire x1="77.385559375" y1="68.34096875" x2="77.77328125" y2="68.11441875" width="0.001" layer="20"/>
+<wire x1="77.77328125" y1="68.11441875" x2="80.93893125" y2="66.09225" width="0.001" layer="20"/>
+<wire x1="80.93893125" y1="66.09225" x2="84.15833125" y2="63.79006875" width="0.001" layer="20"/>
+<wire x1="84.15833125" y1="63.79006875" x2="85.502709375" y2="62.6007" width="0.001" layer="20"/>
+<wire x1="85.502709375" y1="62.6007" x2="87.111390625" y2="61.04721875" width="0.001" layer="20"/>
+<wire x1="87.111390625" y1="61.04721875" x2="88.555040625" y2="59.557659375" width="0.001" layer="20"/>
+<wire x1="88.555040625" y1="59.557659375" x2="89.40433125" y2="58.56001875" width="0.001" layer="20"/>
+<wire x1="89.40433125" y1="58.56001875" x2="89.87446875" y2="57.6451" width="0.001" layer="20"/>
+<wire x1="89.87446875" y1="57.6451" x2="90.440509375" y2="56.5795" width="0.001" layer="20"/>
+<wire x1="90.440509375" y1="56.5795" x2="90.98515" y2="55.48443125" width="0.001" layer="20"/>
+<wire x1="90.98515" y1="55.48443125" x2="91.603440625" y2="53.80238125" width="0.001" layer="20"/>
+<wire x1="91.603440625" y1="53.80238125" x2="92.221540625" y2="51.75601875" width="0.001" layer="20"/>
+<wire x1="92.221540625" y1="51.75601875" x2="92.76561875" y2="49.568040625" width="0.001" layer="20"/>
+<wire x1="92.76561875" y1="49.568040625" x2="93.308340625" y2="47.40961875" width="0.001" layer="20"/>
+<wire x1="93.308340625" y1="47.40961875" x2="93.42406875" y2="46.86995" width="0.001" layer="20"/>
+<wire x1="93.42406875" y1="46.86995" x2="93.38881875" y2="46.289909375" width="0.001" layer="20"/>
+<wire x1="93.38881875" y1="46.289909375" x2="93.177940625" y2="45.53601875" width="0.001" layer="20"/>
+<wire x1="93.177940625" y1="45.53601875" x2="92.766809375" y2="44.47481875" width="0.001" layer="20"/>
+<wire x1="92.766809375" y1="44.47481875" x2="91.979759375" y2="42.4786" width="0.001" layer="20"/>
+<wire x1="91.979759375" y1="42.4786" x2="91.65628125" y2="41.76773125" width="0.001" layer="20"/>
+<wire x1="91.65628125" y1="41.76773125" x2="91.20818125" y2="41.082959375" width="0.001" layer="20"/>
+<wire x1="91.20818125" y1="41.082959375" x2="90.580040625" y2="40.351340625" width="0.001" layer="20"/>
+<wire x1="90.580040625" y1="40.351340625" x2="89.71643125" y2="39.49995" width="0.001" layer="20"/>
+<wire x1="89.71643125" y1="39.49995" x2="87.987159375" y2="38.076890625" width="0.001" layer="20"/>
+<wire x1="87.987159375" y1="38.076890625" x2="87.17103125" y2="37.50128125" width="0.001" layer="20"/>
+<wire x1="87.17103125" y1="37.50128125" x2="86.648690625" y2="37.21135" width="0.001" layer="20"/>
+<wire x1="86.648690625" y1="37.21135" x2="86.2692" y2="37.012190625" width="0.001" layer="20"/>
+<wire x1="86.2692" y1="37.012190625" x2="85.914809375" y2="36.697959375" width="0.001" layer="20"/>
+<wire x1="85.914809375" y1="36.697959375" x2="85.65283125" y2="36.341859375" width="0.001" layer="20"/>
+<wire x1="85.65283125" y1="36.341859375" x2="85.550540625" y2="36.01706875" width="0.001" layer="20"/>
+<wire x1="85.550540625" y1="36.01706875" x2="85.585759375" y2="35.7771" width="0.001" layer="20"/>
+<wire x1="85.585759375" y1="35.7771" x2="85.71208125" y2="35.62733125" width="0.001" layer="20"/>
+<wire x1="85.71208125" y1="35.62733125" x2="85.96056875" y2="35.54886875" width="0.001" layer="20"/>
+<wire x1="85.96056875" y1="35.54886875" x2="86.36225" y2="35.52281875" width="0.001" layer="20"/>
+<wire x1="86.36225" y1="35.52281875" x2="89.13916875" y2="35.38703125" width="0.001" layer="20"/>
+<wire x1="89.13916875" y1="35.38703125" x2="91.143590625" y2="35.3152" width="0.001" layer="20"/>
+<wire x1="91.143590625" y1="35.3152" x2="91.58893125" y2="35.361459375" width="0.001" layer="20"/>
+<wire x1="91.58893125" y1="35.361459375" x2="91.8813" y2="35.46903125" width="0.001" layer="20"/>
+<wire x1="91.8813" y1="35.46903125" x2="96.29631875" y2="37.27773125" width="0.001" layer="20"/>
+<wire x1="96.29631875" y1="37.27773125" x2="101.160959375" y2="39.24703125" width="0.001" layer="20"/>
+<wire x1="101.160959375" y1="39.24703125" x2="105.592740625" y2="41.035459375" width="0.001" layer="20"/>
+<wire x1="105.592740625" y1="41.035459375" x2="108.220659375" y2="42.109040625" width="0.001" layer="20"/>
+<wire x1="108.220659375" y1="42.109040625" x2="109.523059375" y2="42.702290625" width="0.001" layer="20"/>
+<wire x1="109.523059375" y1="42.702290625" x2="109.84593125" y2="42.87968125" width="0.001" layer="20"/>
+<wire x1="109.84593125" y1="42.87968125" x2="110.11886875" y2="42.95346875" width="0.001" layer="20"/>
+<wire x1="110.11886875" y1="42.95346875" x2="112.63045" y2="43.867259375" width="0.001" layer="20"/>
+<wire x1="112.63045" y1="43.867259375" x2="115.63956875" y2="45.05603125" width="0.001" layer="20"/>
+<wire x1="115.63956875" y1="45.05603125" x2="116.3745" y2="45.331" width="0.001" layer="20"/>
+<wire x1="116.3745" y1="45.331" x2="116.374359375" y2="44.41785" width="0.001" layer="20"/>
+<wire x1="116.374359375" y1="44.41785" x2="116.299659375" y2="43.309840625" width="0.001" layer="20"/>
+<wire x1="116.299659375" y1="43.309840625" x2="114.172740625" y2="42.230690625" width="0.001" layer="20"/>
+<wire x1="114.172740625" y1="42.230690625" x2="109.163909375" y2="39.90946875" width="0.001" layer="20"/>
+<wire x1="109.163909375" y1="39.90946875" x2="104.1602" y2="37.601540625" width="0.001" layer="20"/>
+<wire x1="104.1602" y1="37.601540625" x2="102.045509375" y2="36.55435" width="0.001" layer="20"/>
+<wire x1="102.045509375" y1="36.55435" x2="102.104959375" y2="35.023909375" width="0.001" layer="20"/>
+<wire x1="102.104959375" y1="35.023909375" x2="102.15676875" y2="33.983490625" width="0.001" layer="20"/>
+<wire x1="102.15676875" y1="33.983490625" x2="102.098559375" y2="33.5197" width="0.001" layer="20"/>
+<wire x1="102.098559375" y1="33.5197" x2="99.286090625" y2="32.10456875" width="0.001" layer="20"/>
+<wire x1="99.286090625" y1="32.10456875" x2="97.0228" y2="30.962509375" width="0.001" layer="20"/>
+<wire x1="97.0228" y1="30.962509375" x2="96.634659375" y2="30.675340625" width="0.001" layer="20"/>
+<wire x1="96.634659375" y1="30.675340625" x2="96.50318125" y2="30.43393125" width="0.001" layer="20"/>
+<wire x1="96.50318125" y1="30.43393125" x2="96.13323125" y2="28.60001875" width="0.001" layer="20"/>
+<wire x1="96.13323125" y1="28.60001875" x2="95.39188125" y2="25.46461875" width="0.001" layer="20"/>
+<wire x1="95.39188125" y1="25.46461875" x2="95.051640625" y2="24.073809375" width="0.001" layer="20"/>
+<wire x1="95.051640625" y1="24.073809375" x2="95.02161875" y2="23.723659375" width="0.001" layer="20"/>
+<wire x1="95.02161875" y1="23.723659375" x2="95.070540625" y2="23.51596875" width="0.001" layer="20"/>
+<wire x1="95.070540625" y1="23.51596875" x2="95.12525" y2="23.349640625" width="0.001" layer="20"/>
+<wire x1="95.12525" y1="23.349640625" x2="95.109" y2="23.148240625" width="0.001" layer="20"/>
+<wire x1="95.109" y1="23.148240625" x2="94.8249" y2="22.476259375" width="0.001" layer="20"/>
+<wire x1="94.8249" y1="22.476259375" x2="94.2304" y2="21.534740625" width="0.001" layer="20"/>
+<wire x1="94.2304" y1="21.534740625" x2="93.8549" y2="20.940190625" width="0.001" layer="20"/>
+<wire x1="93.8549" y1="20.940190625" x2="93.24021875" y2="19.74986875" width="0.001" layer="20"/>
+<wire x1="93.24021875" y1="19.74986875" x2="92.269390625" y2="17.9489" width="0.001" layer="20"/>
+<wire x1="92.269390625" y1="17.9489" x2="91.15986875" y2="16.256240625" width="0.001" layer="20"/>
+<wire x1="91.15986875" y1="16.256240625" x2="89.90911875" y2="14.6694" width="0.001" layer="20"/>
+<wire x1="89.90911875" y1="14.6694" x2="88.514609375" y2="13.1859" width="0.001" layer="20"/>
+<wire x1="88.514609375" y1="13.1859" x2="86.97378125" y2="11.80325" width="0.001" layer="20"/>
+<wire x1="86.97378125" y1="11.80325" x2="85.284090625" y2="10.51898125" width="0.001" layer="20"/>
+<wire x1="85.284090625" y1="10.51898125" x2="83.443" y2="9.3306" width="0.001" layer="20"/>
+<wire x1="83.443" y1="9.3306" x2="81.44796875" y2="8.23561875" width="0.001" layer="20"/>
+<wire x1="81.44796875" y1="8.23561875" x2="79.9208" y2="7.38376875" width="0.001" layer="20"/>
+<wire x1="79.9208" y1="7.38376875" x2="78.754959375" y2="6.60398125" width="0.001" layer="20"/>
+<wire x1="78.754959375" y1="6.60398125" x2="75.791940625" y2="3.968940625" width="0.001" layer="20"/>
+<wire x1="75.791940625" y1="3.968940625" x2="72.03591875" y2="0.31028125" width="0.001" layer="20"/>
+<wire x1="72.03591875" y1="0.31028125" x2="69.832290625" y2="-1.922540625" width="0.001" layer="20"/>
+<wire x1="69.832290625" y1="-1.922540625" x2="66.6781" y2="-2.040959375" width="0.001" layer="20"/>
+<wire x1="66.6781" y1="-2.040959375" x2="59.1583" y2="-2.298440625" width="0.001" layer="20"/>
+<wire x1="59.1583" y1="-2.298440625" x2="59.158209375" y2="-2.29858125" width="0.001" layer="20"/>
+<wire x1="59.158209375" y1="-2.29858125" x2="52.83878125" y2="-2.43336875" width="0.001" layer="20"/>
+<wire x1="52.83878125" y1="-2.43336875" x2="45.722509375" y2="-2.49181875" width="0.001" layer="20"/>
+<wire x1="45.722509375" y1="-2.49181875" x2="39.42056875" y2="-2.46958125" width="0.001" layer="20"/>
+<wire x1="39.42056875" y1="-2.46958125" x2="35.544159375" y2="-2.3623" width="0.001" layer="20"/>
+<wire x1="35.544159375" y1="-2.3623" x2="28.33258125" y2="-1.78206875" width="0.001" layer="20"/>
+<wire x1="28.33258125" y1="-1.78206875" x2="22.447309375" y2="-1.16205" width="0.001" layer="20"/>
+<wire x1="22.447309375" y1="-1.16205" x2="16.284509375" y2="-0.374359375" width="0.001" layer="20"/>
+<wire x1="16.284509375" y1="-0.374359375" x2="15.81393125" y2="0.100809375" width="0.001" layer="20"/>
+<wire x1="15.81393125" y1="0.100809375" x2="14.9648" y2="1.377940625" width="0.001" layer="20"/>
+<wire x1="14.9648" y1="1.377940625" x2="12.7271" y2="4.946" width="0.001" layer="20"/>
+<wire x1="12.7271" y1="4.946" x2="10.562109375" y2="8.489709375" width="0.001" layer="20"/>
+<wire x1="10.562109375" y1="8.489709375" x2="9.54886875" y2="10.10761875" width="0.001" layer="20"/>
+<wire x1="9.54886875" y1="10.10761875" x2="8.47655" y2="11.65895" width="0.001" layer="20"/>
+<wire x1="8.47655" y1="11.65895" x2="7.66415" y2="12.680240625" width="0.001" layer="20"/>
+<wire x1="7.66415" y1="12.680240625" x2="6.94653125" y2="13.39355" width="0.001" layer="20"/>
+<wire x1="6.94653125" y1="13.39355" x2="6.236659375" y2="13.871540625" width="0.001" layer="20"/>
+<wire x1="6.236659375" y1="13.871540625" x2="5.44748125" y2="14.18685" width="0.001" layer="20"/>
+<wire x1="5.44748125" y1="14.18685" x2="4.83953125" y2="14.46711875" width="0.001" layer="20"/>
+<wire x1="4.83953125" y1="14.46711875" x2="4.221309375" y2="14.88713125" width="0.001" layer="20"/>
+<wire x1="4.221309375" y1="14.88713125" x2="3.43735" y2="15.4365" width="0.001" layer="20"/>
+<wire x1="3.43735" y1="15.4365" x2="2.441690625" y2="15.980590625" width="0.001" layer="20"/>
+<wire x1="2.441690625" y1="15.980590625" x2="1.30361875" y2="16.495259375" width="0.001" layer="20"/>
+<wire x1="1.30361875" y1="16.495259375" x2="0.09243125" y2="16.956390625" width="0.001" layer="20"/>
+<wire x1="0.09243125" y1="16.956390625" x2="-1.122590625" y2="17.33986875" width="0.001" layer="20"/>
+<wire x1="-1.122590625" y1="17.33986875" x2="-2.272140625" y2="17.62156875" width="0.001" layer="20"/>
+<wire x1="-2.272140625" y1="17.62156875" x2="-3.286940625" y2="17.777359375" width="0.001" layer="20"/>
+<wire x1="-3.286940625" y1="17.777359375" x2="-4.097690625" y2="17.78313125" width="0.001" layer="20"/>
+<wire x1="-4.097690625" y1="17.78313125" x2="-4.688259375" y2="17.71656875" width="0.001" layer="20"/>
+<wire x1="-4.688259375" y1="17.71656875" x2="-4.60816875" y2="20.11553125" width="0.001" layer="20"/>
+<wire x1="-4.60816875" y1="20.11553125" x2="-4.396190625" y2="25.93743125" width="0.001" layer="20"/>
+<wire x1="-4.396190625" y1="25.93743125" x2="-4.320190625" y2="28.84983125" width="0.001" layer="20"/>
+<wire x1="-4.320190625" y1="28.84983125" x2="-4.368090625" y2="29.37195" width="0.001" layer="20"/>
+<wire x1="-4.368090625" y1="29.37195" x2="-4.480859375" y2="29.599640625" width="0.001" layer="20"/>
+<wire x1="-4.480859375" y1="29.599640625" x2="-4.62383125" y2="29.872190625" width="0.001" layer="20"/>
+<wire x1="-4.62383125" y1="29.872190625" x2="-4.61903125" y2="30.2116" width="0.001" layer="20"/>
+<wire x1="-4.61903125" y1="30.2116" x2="-4.59418125" y2="30.52196875" width="0.001" layer="20"/>
+<wire x1="-4.59418125" y1="30.52196875" x2="-4.64448125" y2="30.74483125" width="0.001" layer="20"/>
+<wire x1="-4.64448125" y1="30.74483125" x2="-5.38381875" y2="30.917509375" width="0.001" layer="20"/>
+<wire x1="-5.38381875" y1="30.917509375" x2="-7.32315" y2="31.113109375" width="0.001" layer="20"/>
+<wire x1="-7.32315" y1="31.113109375" x2="-10.3941" y2="31.39941875" width="0.001" layer="20"/>
+<wire x1="-10.3941" y1="31.39941875" x2="-10.8902" y2="31.478" width="0.001" layer="20"/>
+<wire x1="-10.8902" y1="31.478" x2="-10.890059375" y2="32.651590625" width="0.001" layer="20"/>
+<wire x1="-10.890059375" y1="32.651590625" x2="-10.84806875" y2="33.66953125" width="0.001" layer="20"/>
+<wire x1="-10.84806875" y1="33.66953125" x2="-10.753840625" y2="33.80356875" width="0.001" layer="20"/>
+<wire x1="-10.753840625" y1="33.80356875" x2="-10.57366875" y2="33.825309375" width="0.001" layer="20"/>
+<wire x1="-10.57366875" y1="33.825309375" x2="-10.315759375" y2="33.897290625" width="0.001" layer="20"/>
+<wire x1="-10.315759375" y1="33.897290625" x2="-10.18271875" y2="34.122959375" width="0.001" layer="20"/>
+<wire x1="-10.18271875" y1="34.122959375" x2="-9.688790625" y2="37.14411875" width="0.001" layer="20"/>
+<wire x1="-9.688790625" y1="37.14411875" x2="-9.302559375" y2="40.028009375" width="0.001" layer="20"/>
+<wire x1="-9.302559375" y1="40.028009375" x2="-9.32778125" y2="40.281990625" width="0.001" layer="20"/>
+<wire x1="-9.32778125" y1="40.281990625" x2="-9.45663125" y2="40.437759375" width="0.001" layer="20"/>
+<wire x1="-9.45663125" y1="40.437759375" x2="-10.344540625" y2="40.64311875" width="0.001" layer="20"/>
+<wire x1="9.492709375" y1="23.58096875" x2="9.435809375" y2="22.89426875" width="0.001" layer="20"/>
+<wire x1="9.435809375" y1="22.89426875" x2="9.48215" y2="22.397359375" width="0.001" layer="20"/>
+<wire x1="9.48215" y1="22.397359375" x2="9.62655" y2="22.036909375" width="0.001" layer="20"/>
+<wire x1="9.62655" y1="22.036909375" x2="9.90226875" y2="21.76268125" width="0.001" layer="20"/>
+<wire x1="9.90226875" y1="21.76268125" x2="10.342559375" y2="21.52441875" width="0.001" layer="20"/>
+<wire x1="10.342559375" y1="21.52441875" x2="10.59428125" y2="21.42956875" width="0.001" layer="20"/>
+<wire x1="10.59428125" y1="21.42956875" x2="10.78543125" y2="21.43398125" width="0.001" layer="20"/>
+<wire x1="10.78543125" y1="21.43398125" x2="11.28183125" y2="21.83993125" width="0.001" layer="20"/>
+<wire x1="11.28183125" y1="21.83993125" x2="11.6553" y2="22.33013125" width="0.001" layer="20"/>
+<wire x1="11.6553" y1="22.33013125" x2="11.73161875" y2="22.977640625" width="0.001" layer="20"/>
+<wire x1="11.73161875" y1="22.977640625" x2="11.65435" y2="23.6272" width="0.001" layer="20"/>
+<wire x1="11.65435" y1="23.6272" x2="11.27188125" y2="24.1253" width="0.001" layer="20"/>
+<wire x1="11.27188125" y1="24.1253" x2="10.9086" y2="24.42068125" width="0.001" layer="20"/>
+<wire x1="10.9086" y1="24.42068125" x2="10.581659375" y2="24.504840625" width="0.001" layer="20"/>
+<wire x1="10.581659375" y1="24.504840625" x2="10.23626875" y2="24.373959375" width="0.001" layer="20"/>
+<wire x1="10.23626875" y1="24.373959375" x2="9.81763125" y2="24.024240625" width="0.001" layer="20"/>
+<wire x1="9.81763125" y1="24.024240625" x2="9.6099" y2="23.79821875" width="0.001" layer="20"/>
+<wire x1="9.6099" y1="23.79821875" x2="9.492709375" y2="23.58096875" width="0.001" layer="20"/>
+<wire x1="20.92743125" y1="22.59726875" x2="20.8598" y2="23.011140625" width="0.001" layer="20"/>
+<wire x1="20.8598" y1="23.011140625" x2="20.948190625" y2="23.383840625" width="0.001" layer="20"/>
+<wire x1="20.948190625" y1="23.383840625" x2="21.17711875" y2="23.79388125" width="0.001" layer="20"/>
+<wire x1="21.17711875" y1="23.79388125" x2="21.4922" y2="24.163340625" width="0.001" layer="20"/>
+<wire x1="21.4922" y1="24.163340625" x2="21.83903125" y2="24.414259375" width="0.001" layer="20"/>
+<wire x1="21.83903125" y1="24.414259375" x2="22.20885" y2="24.52121875" width="0.001" layer="20"/>
+<wire x1="22.20885" y1="24.52121875" x2="22.5617" y2="24.33536875" width="0.001" layer="20"/>
+<wire x1="22.5617" y1="24.33536875" x2="22.89071875" y2="24.033" width="0.001" layer="20"/>
+<wire x1="22.89071875" y1="24.033" x2="23.09918125" y2="23.69165" width="0.001" layer="20"/>
+<wire x1="23.09918125" y1="23.69165" x2="23.197840625" y2="23.28508125" width="0.001" layer="20"/>
+<wire x1="23.197840625" y1="23.28508125" x2="23.197490625" y2="22.787059375" width="0.001" layer="20"/>
+<wire x1="23.197490625" y1="22.787059375" x2="23.0717" y2="22.188909375" width="0.001" layer="20"/>
+<wire x1="23.0717" y1="22.188909375" x2="22.726790625" y2="21.7618" width="0.001" layer="20"/>
+<wire x1="22.726790625" y1="21.7618" x2="22.43981875" y2="21.516909375" width="0.001" layer="20"/>
+<wire x1="22.43981875" y1="21.516909375" x2="22.237509375" y2="21.418909375" width="0.001" layer="20"/>
+<wire x1="22.237509375" y1="21.418909375" x2="22.02215" y2="21.452790625" width="0.001" layer="20"/>
+<wire x1="22.02215" y1="21.452790625" x2="21.696009375" y2="21.603559375" width="0.001" layer="20"/>
+<wire x1="21.696009375" y1="21.603559375" x2="21.37628125" y2="21.84173125" width="0.001" layer="20"/>
+<wire x1="21.37628125" y1="21.84173125" x2="21.109840625" y2="22.190209375" width="0.001" layer="20"/>
+<wire x1="21.109840625" y1="22.190209375" x2="20.92743125" y2="22.59726875" width="0.001" layer="20"/>
+<wire x1="32.42496875" y1="22.576640625" x2="32.38293125" y2="22.990909375" width="0.001" layer="20"/>
+<wire x1="32.38293125" y1="22.990909375" x2="32.43698125" y2="23.404340625" width="0.001" layer="20"/>
+<wire x1="32.43698125" y1="23.404340625" x2="32.58673125" y2="23.790109375" width="0.001" layer="20"/>
+<wire x1="32.58673125" y1="23.790109375" x2="32.831790625" y2="24.12136875" width="0.001" layer="20"/>
+<wire x1="32.831790625" y1="24.12136875" x2="33.17176875" y2="24.37126875" width="0.001" layer="20"/>
+<wire x1="33.17176875" y1="24.37126875" x2="33.5126" y2="24.49686875" width="0.001" layer="20"/>
+<wire x1="33.5126" y1="24.49686875" x2="33.814040625" y2="24.48543125" width="0.001" layer="20"/>
+<wire x1="33.814040625" y1="24.48543125" x2="34.10488125" y2="24.32878125" width="0.001" layer="20"/>
+<wire x1="34.10488125" y1="24.32878125" x2="34.41388125" y2="24.01875" width="0.001" layer="20"/>
+<wire x1="34.41388125" y1="24.01875" x2="34.6807" y2="23.56398125" width="0.001" layer="20"/>
+<wire x1="34.6807" y1="23.56398125" x2="34.75043125" y2="22.95425" width="0.001" layer="20"/>
+<wire x1="34.75043125" y1="22.95425" x2="34.67258125" y2="22.32688125" width="0.001" layer="20"/>
+<wire x1="34.67258125" y1="22.32688125" x2="34.300640625" y2="21.83993125" width="0.001" layer="20"/>
+<wire x1="34.300640625" y1="21.83993125" x2="34.30065" y2="21.83993125" width="0.001" layer="20"/>
+<wire x1="34.30065" y1="21.83993125" x2="33.98153125" y2="21.551190625" width="0.001" layer="20"/>
+<wire x1="33.98153125" y1="21.551190625" x2="33.72661875" y2="21.424109375" width="0.001" layer="20"/>
+<wire x1="33.72661875" y1="21.424109375" x2="33.466440625" y2="21.444259375" width="0.001" layer="20"/>
+<wire x1="33.466440625" y1="21.444259375" x2="33.13153125" y2="21.59721875" width="0.001" layer="20"/>
+<wire x1="33.13153125" y1="21.59721875" x2="32.79888125" y2="21.852959375" width="0.001" layer="20"/>
+<wire x1="32.79888125" y1="21.852959375" x2="32.563490625" y2="22.18838125" width="0.001" layer="20"/>
+<wire x1="32.563490625" y1="22.18838125" x2="32.42496875" y2="22.576640625" width="0.001" layer="20"/>
+<wire x1="43.99215" y1="23.4825" x2="43.905590625" y2="23.05005" width="0.001" layer="20"/>
+<wire x1="43.905590625" y1="23.05005" x2="43.936040625" y2="22.603890625" width="0.001" layer="20"/>
+<wire x1="43.936040625" y1="22.603890625" x2="44.10321875" y2="22.17501875" width="0.001" layer="20"/>
+<wire x1="44.10321875" y1="22.17501875" x2="44.36896875" y2="21.853409375" width="0.001" layer="20"/>
+<wire x1="44.36896875" y1="21.853409375" x2="44.7097" y2="21.616690625" width="0.001" layer="20"/>
+<wire x1="44.7097" y1="21.616690625" x2="45.068490625" y2="21.4941" width="0.001" layer="20"/>
+<wire x1="45.068490625" y1="21.4941" x2="45.38843125" y2="21.514859375" width="0.001" layer="20"/>
+<wire x1="45.38843125" y1="21.514859375" x2="45.6708" y2="21.71376875" width="0.001" layer="20"/>
+<wire x1="45.6708" y1="21.71376875" x2="45.9621" y2="22.05131875" width="0.001" layer="20"/>
+<wire x1="45.9621" y1="22.05131875" x2="46.2182" y2="22.68108125" width="0.001" layer="20"/>
+<wire x1="46.2182" y1="22.68108125" x2="46.210740625" y2="23.34371875" width="0.001" layer="20"/>
+<wire x1="46.210740625" y1="23.34371875" x2="45.9609" y2="23.93591875" width="0.001" layer="20"/>
+<wire x1="45.9609" y1="23.93591875" x2="45.751709375" y2="24.173309375" width="0.001" layer="20"/>
+<wire x1="45.751709375" y1="24.173309375" x2="45.48988125" y2="24.35435" width="0.001" layer="20"/>
+<wire x1="45.48988125" y1="24.35435" x2="45.11408125" y2="24.45536875" width="0.001" layer="20"/>
+<wire x1="45.11408125" y1="24.45536875" x2="44.756690625" y2="24.387690625" width="0.001" layer="20"/>
+<wire x1="44.756690625" y1="24.387690625" x2="44.43743125" y2="24.18231875" width="0.001" layer="20"/>
+<wire x1="44.43743125" y1="24.18231875" x2="44.176" y2="23.870259375" width="0.001" layer="20"/>
+<wire x1="44.176" y1="23.870259375" x2="43.99215" y2="23.4825" width="0.001" layer="20"/>
+<wire x1="55.54335" y1="22.34086875" x2="55.3281" y2="22.93768125" width="0.001" layer="20"/>
+<wire x1="55.3281" y1="22.93768125" x2="55.498690625" y2="23.55518125" width="0.001" layer="20"/>
+<wire x1="55.498690625" y1="23.55518125" x2="55.799590625" y2="24.04961875" width="0.001" layer="20"/>
+<wire x1="55.799590625" y1="24.04961875" x2="56.170090625" y2="24.360809375" width="0.001" layer="20"/>
+<wire x1="56.170090625" y1="24.360809375" x2="56.57838125" y2="24.50575" width="0.001" layer="20"/>
+<wire x1="56.57838125" y1="24.50575" x2="56.98585" y2="24.361309375" width="0.001" layer="20"/>
+<wire x1="56.98585" y1="24.361309375" x2="57.293259375" y2="24.11898125" width="0.001" layer="20"/>
+<wire x1="57.293259375" y1="24.11898125" x2="57.542040625" y2="23.761909375" width="0.001" layer="20"/>
+<wire x1="57.542040625" y1="23.761909375" x2="57.708440625" y2="23.33486875" width="0.001" layer="20"/>
+<wire x1="57.708440625" y1="23.33486875" x2="57.768690625" y2="22.88266875" width="0.001" layer="20"/>
+<wire x1="57.768690625" y1="22.88266875" x2="57.6913" y2="22.482359375" width="0.001" layer="20"/>
+<wire x1="57.6913" y1="22.482359375" x2="57.490490625" y2="22.07401875" width="0.001" layer="20"/>
+<wire x1="57.490490625" y1="22.07401875" x2="57.211759375" y2="21.729109375" width="0.001" layer="20"/>
+<wire x1="57.211759375" y1="21.729109375" x2="56.90061875" y2="21.51913125" width="0.001" layer="20"/>
+<wire x1="56.90061875" y1="21.51913125" x2="56.90061875" y2="21.519259375" width="0.001" layer="20"/>
+<wire x1="56.90061875" y1="21.519259375" x2="56.53863125" y2="21.40646875" width="0.001" layer="20"/>
+<wire x1="56.53863125" y1="21.40646875" x2="56.181690625" y2="21.557559375" width="0.001" layer="20"/>
+<wire x1="56.181690625" y1="21.557559375" x2="55.84273125" y2="21.848659375" width="0.001" layer="20"/>
+<wire x1="55.84273125" y1="21.848659375" x2="55.54335" y2="22.34086875" width="0.001" layer="20"/>
+<circle x="52.705" y="72.39" radius="2.83980625" width="0.1524" layer="20"/>
+<polygon width="0.001" layer="29">
+<vertex x="73.55413125" y="15.63383125"/>
+<vertex x="73.52583125" y="16.358809375"/>
+<vertex x="73.59083125" y="16.46903125"/>
+<vertex x="73.72431875" y="16.490240625"/>
+<vertex x="73.97958125" y="16.36176875"/>
+<vertex x="74.24135" y="16.060290625"/>
+<vertex x="74.563040625" y="15.707690625"/>
+<vertex x="75.06816875" y="15.594759375"/>
+<vertex x="75.515740625" y="15.5121"/>
+<vertex x="75.603790625" y="15.429359375"/>
+<vertex x="75.6286" y="15.30491875"/>
+<vertex x="75.589740625" y="15.10491875"/>
+<vertex x="75.496309375" y="14.973990625"/>
+<vertex x="75.373" y="14.818540625"/>
+<vertex x="75.451359375" y="14.60668125"/>
+<vertex x="76.282359375" y="13.920959375"/>
+<vertex x="77.003909375" y="13.481959375"/>
+<vertex x="77.503459375" y="13.358090625"/>
+<vertex x="77.697190625" y="13.41668125"/>
+<vertex x="77.86806875" y="13.5569"/>
+<vertex x="78.184840625" y="14.08595"/>
+<vertex x="78.3456" y="14.510609375"/>
+<vertex x="78.42741875" y="15.11411875"/>
+<vertex x="78.4372" y="18.21513125"/>
+<vertex x="78.37135" y="21.08756875"/>
+<vertex x="78.30633125" y="21.655009375"/>
+<vertex x="78.205690625" y="21.867740625"/>
+<vertex x="78.060790625" y="22.205159375"/>
+<vertex x="78.00828125" y="22.78915"/>
+<vertex x="78.050059375" y="23.405790625"/>
+<vertex x="78.188040625" y="23.841159375"/>
+<vertex x="78.31818125" y="24.354240625"/>
+<vertex x="78.341990625" y="25.42503125"/>
+<vertex x="78.376390625" y="26.913309375"/>
+<vertex x="78.589940625" y="27.033840625"/>
+<vertex x="79.06503125" y="27.07866875"/>
+<vertex x="79.4286" y="27.070359375"/>
+<vertex x="79.62496875" y="27.015159375"/>
+<vertex x="79.71936875" y="26.867690625"/>
+<vertex x="79.77703125" y="26.58258125"/>
+<vertex x="79.86048125" y="25.667559375"/>
+<vertex x="79.901009375" y="25.358559375"/>
+<vertex x="79.996140625" y="25.2039"/>
+<vertex x="80.07051875" y="24.99775"/>
+<vertex x="80.041890625" y="24.513690625"/>
+<vertex x="79.918109375" y="24.00013125"/>
+<vertex x="79.70925" y="23.80438125"/>
+<vertex x="79.5368" y="23.6888"/>
+<vertex x="79.46506875" y="23.50056875"/>
+<vertex x="79.385340625" y="23.313809375"/>
+<vertex x="79.16876875" y="23.218340625"/>
+<vertex x="78.92233125" y="23.116690625"/>
+<vertex x="78.8281" y="22.94476875"/>
+<vertex x="78.891509375" y="22.764840625"/>
+<vertex x="79.11803125" y="22.63918125"/>
+<vertex x="79.40801875" y="22.601059375"/>
+<vertex x="79.59666875" y="22.66891875"/>
+<vertex x="79.6989" y="22.855859375"/>
+<vertex x="79.729659375" y="23.174959375"/>
+<vertex x="79.80771875" y="23.55436875"/>
+<vertex x="80.011590625" y="23.73615"/>
+<vertex x="80.2958" y="23.706140625"/>
+<vertex x="80.61486875" y="23.45021875"/>
+<vertex x="80.83056875" y="23.14516875"/>
+<vertex x="80.92028125" y="22.91033125"/>
+<vertex x="80.76185" y="22.360340625"/>
+<vertex x="80.44735" y="21.787"/>
+<vertex x="80.3127" y="21.413690625"/>
+<vertex x="80.209690625" y="20.79481875"/>
+<vertex x="80.04065" y="18.251359375"/>
+<vertex x="80.164190625" y="15.92771875"/>
+<vertex x="80.375990625" y="14.24213125"/>
+<vertex x="80.497309375" y="13.87451875"/>
+<vertex x="80.67076875" y="13.634159375"/>
+<vertex x="81.01411875" y="13.39836875"/>
+<vertex x="81.4223" y="13.36893125"/>
+<vertex x="81.912709375" y="13.548759375"/>
+<vertex x="82.502709375" y="13.94075"/>
+<vertex x="83.18593125" y="14.57953125"/>
+<vertex x="83.249059375" y="14.79481875"/>
+<vertex x="83.15673125" y="14.98906875"/>
+<vertex x="83.051059375" y="15.21"/>
+<vertex x="83.10653125" y="15.39498125"/>
+<vertex x="83.30526875" y="15.522059375"/>
+<vertex x="83.629409375" y="15.5693"/>
+<vertex x="84.03593125" y="15.637040625"/>
+<vertex x="84.32441875" y="15.83388125"/>
+<vertex x="84.5535" y="16.020740625"/>
+<vertex x="84.786140625" y="16.09846875"/>
+<vertex x="84.960309375" y="15.98436875"/>
+<vertex x="85.022009375" y="15.668290625"/>
+<vertex x="84.97075" y="15.18956875"/>
+<vertex x="84.805990625" y="14.58753125"/>
+<vertex x="84.569190625" y="14.0659"/>
+<vertex x="84.435440625" y="14.00523125"/>
+<vertex x="84.23881875" y="14.02585"/>
+<vertex x="83.90518125" y="14.00466875"/>
+<vertex x="83.627359375" y="13.70225"/>
+<vertex x="83.29673125" y="13.33408125"/>
+<vertex x="82.817140625" y="12.94808125"/>
+<vertex x="82.29808125" y="12.622309375"/>
+<vertex x="81.84903125" y="12.434809375"/>
+<vertex x="80.578259375" y="11.91075"/>
+<vertex x="79.82243125" y="11.59826875"/>
+<vertex x="79.321490625" y="11.468359375"/>
+<vertex x="78.86256875" y="11.57881875"/>
+<vertex x="78.207740625" y="11.84425"/>
+<vertex x="78.2077" y="11.84425"/>
+<vertex x="76.884790625" y="12.387940625"/>
+<vertex x="76.175040625" y="12.64775"/>
+<vertex x="75.636490625" y="12.927759375"/>
+<vertex x="75.24203125" y="13.245340625"/>
+<vertex x="74.96453125" y="13.617859375"/>
+<vertex x="74.69981875" y="14.007459375"/>
+<vertex x="74.618440625" y="14.021009375"/>
+<vertex x="74.545540625" y="13.9329"/>
+<vertex x="74.39065" y="13.78056875"/>
+<vertex x="74.187759375" y="13.717209375"/>
+<vertex x="73.982290625" y="13.8445"/>
+<vertex x="73.8049" y="14.21635"/>
+<vertex x="73.66051875" y="14.817790625"/>
+</polygon>
+<polygon width="0.001" layer="29">
+<vertex x="31.677709375" y="22.14798125"/>
+<vertex x="31.5843" y="22.72921875"/>
+<vertex x="31.60703125" y="23.328209375"/>
+<vertex x="31.7479" y="23.911859375"/>
+<vertex x="32.00888125" y="24.447059375"/>
+<vertex x="32.391940625" y="24.9007"/>
+<vertex x="32.92486875" y="25.276759375"/>
+<vertex x="33.55003125" y="25.35888125"/>
+<vertex x="34.151809375" y="25.287190625"/>
+<vertex x="34.61378125" y="25.011509375"/>
+<vertex x="34.92885" y="24.694490625"/>
+<vertex x="35.18111875" y="24.33191875"/>
+<vertex x="35.48943125" y="23.50948125"/>
+<vertex x="35.52298125" y="22.622859375"/>
+<vertex x="35.4318" y="22.18006875"/>
+<vertex x="35.26601875" y="21.750740625"/>
+<vertex x="35.044659375" y="21.38081875"/>
+<vertex x="34.77728125" y="21.078840625"/>
+<vertex x="34.47153125" y="20.84745"/>
+<vertex x="34.13505" y="20.689290625"/>
+<vertex x="33.775509375" y="20.607009375"/>
+<vertex x="33.40055" y="20.603240625"/>
+<vertex x="33.01783125" y="20.68063125"/>
+<vertex x="32.634990625" y="20.84183125"/>
+<vertex x="32.205040625" y="21.17118125"/>
+<vertex x="31.88528125" y="21.6176"/>
+</polygon>
+<polygon width="0.001" layer="29">
+<vertex x="20.2416" y="23.99463125"/>
+<vertex x="20.1348" y="22.977640625"/>
+<vertex x="20.19263125" y="22.201809375"/>
+<vertex x="20.376609375" y="21.59501875"/>
+<vertex x="20.69555" y="21.13861875"/>
+<vertex x="21.15825" y="20.813959375"/>
+<vertex x="21.582309375" y="20.66903125"/>
+<vertex x="22.05635" y="20.6074"/>
+<vertex x="22.51326875" y="20.63176875"/>
+<vertex x="22.88591875" y="20.74481875"/>
+<vertex x="23.203640625" y="20.953959375"/>
+<vertex x="23.478609375" y="21.22771875"/>
+<vertex x="23.885090625" y="21.92961875"/>
+<vertex x="24.07481875" y="22.77148125"/>
+<vertex x="24.01728125" y="23.674259375"/>
+<vertex x="23.78155" y="24.34093125"/>
+<vertex x="23.2853" y="24.93266875"/>
+<vertex x="22.938340625" y="25.254309375"/>
+<vertex x="22.68598125" y="25.41275"/>
+<vertex x="22.414740625" y="25.4505"/>
+<vertex x="22.011109375" y="25.410109375"/>
+<vertex x="21.15431875" y="25.177840625"/>
+<vertex x="20.8308" y="24.97806875"/>
+<vertex x="20.572959375" y="24.71703125"/>
+<vertex x="20.37761875" y="24.390590625"/>
+</polygon>
+<polygon width="0.001" layer="29">
+<vertex x="8.79135" y="24.10718125"/>
+<vertex x="8.58693125" y="23.502809375"/>
+<vertex x="8.59448125" y="22.63363125"/>
+<vertex x="8.68096875" y="22.017490625"/>
+<vertex x="8.829540625" y="21.54136875"/>
+<vertex x="9.02733125" y="21.234359375"/>
+<vertex x="9.261459375" y="21.125559375"/>
+<vertex x="9.781190625" y="20.78656875"/>
+<vertex x="10.209040625" y="20.52455"/>
+<vertex x="10.726340625" y="20.538109375"/>
+<vertex x="11.22503125" y="20.67416875"/>
+<vertex x="11.63666875" y="20.906309375"/>
+<vertex x="11.97391875" y="21.24418125"/>
+<vertex x="12.24945" y="21.697409375"/>
+<vertex x="12.4574" y="22.33565"/>
+<vertex x="12.53043125" y="23.04243125"/>
+<vertex x="12.46775" y="23.71095"/>
+<vertex x="12.26855" y="24.2344"/>
+<vertex x="11.794659375" y="24.8915"/>
+<vertex x="11.368009375" y="25.26966875"/>
+<vertex x="10.911140625" y="25.41478125"/>
+<vertex x="10.3466" y="25.37273125"/>
+<vertex x="9.86191875" y="25.22583125"/>
+<vertex x="9.450909375" y="24.97388125"/>
+<vertex x="9.098940625" y="24.60496875"/>
+</polygon>
+<polygon width="0.001" layer="29">
+<vertex x="43.00866875" y="22.62686875"/>
+<vertex x="43.00356875" y="23.2241"/>
+<vertex x="43.10541875" y="23.81063125"/>
+<vertex x="43.31126875" y="24.35053125"/>
+<vertex x="43.618209375" y="24.807890625"/>
+<vertex x="44.02328125" y="25.146790625"/>
+<vertex x="44.5172" y="25.32983125"/>
+<vertex x="45.0986" y="25.390009375"/>
+<vertex x="45.658909375" y="25.32758125"/>
+<vertex x="46.08953125" y="25.142790625"/>
+<vertex x="46.40563125" y="24.836059375"/>
+<vertex x="46.65835" y="24.447340625"/>
+<vertex x="46.84441875" y="23.997259375"/>
+<vertex x="46.96055" y="23.50648125"/>
+<vertex x="47.00346875" y="22.995640625"/>
+<vertex x="46.969890625" y="22.48538125"/>
+<vertex x="46.85655" y="21.996359375"/>
+<vertex x="46.66015" y="21.54921875"/>
+<vertex x="46.29076875" y="21.04231875"/>
+<vertex x="45.86431875" y="20.68668125"/>
+<vertex x="45.421490625" y="20.50735"/>
+<vertex x="45.00296875" y="20.52936875"/>
+<vertex x="45.00296875" y="20.529109375"/>
+<vertex x="44.5093" y="20.65286875"/>
+<vertex x="44.121040625" y="20.82591875"/>
+<vertex x="43.69501875" y="21.13015"/>
+<vertex x="43.35146875" y="21.54398125"/>
+<vertex x="43.123659375" y="22.054859375"/>
+</polygon>
+<polygon width="0.001" layer="29">
+<vertex x="31.677709375" y="22.14798125"/>
+<vertex x="31.5843" y="22.72921875"/>
+<vertex x="31.60703125" y="23.328209375"/>
+<vertex x="31.7479" y="23.911859375"/>
+<vertex x="32.00888125" y="24.447059375"/>
+<vertex x="32.391940625" y="24.9007"/>
+<vertex x="32.92486875" y="25.276759375"/>
+<vertex x="33.55003125" y="25.35888125"/>
+<vertex x="34.151809375" y="25.287190625"/>
+<vertex x="34.61378125" y="25.011509375"/>
+<vertex x="34.92885" y="24.694490625"/>
+<vertex x="35.18111875" y="24.33191875"/>
+<vertex x="35.48943125" y="23.50948125"/>
+<vertex x="35.52298125" y="22.622859375"/>
+<vertex x="35.4318" y="22.18006875"/>
+<vertex x="35.26601875" y="21.750740625"/>
+<vertex x="35.044659375" y="21.38081875"/>
+<vertex x="34.77728125" y="21.078840625"/>
+<vertex x="34.47153125" y="20.84745"/>
+<vertex x="34.13505" y="20.689290625"/>
+<vertex x="33.775509375" y="20.607009375"/>
+<vertex x="33.40055" y="20.603240625"/>
+<vertex x="33.01783125" y="20.68063125"/>
+<vertex x="32.634990625" y="20.84183125"/>
+<vertex x="32.205040625" y="21.17118125"/>
+<vertex x="31.88528125" y="21.6176"/>
+</polygon>
+<polygon width="0.001" layer="29">
+<vertex x="54.554409375" y="23.5428"/>
+<vertex x="54.516040625" y="22.98516875"/>
+<vertex x="54.593190625" y="22.38675"/>
+<vertex x="54.757259375" y="21.87718125"/>
+<vertex x="55.000740625" y="21.42235"/>
+<vertex x="55.30526875" y="21.049940625"/>
+<vertex x="55.652509375" y="20.78765"/>
+<vertex x="56.074440625" y="20.65163125"/>
+<vertex x="56.594709375" y="20.60828125"/>
+<vertex x="57.09771875" y="20.657009375"/>
+<vertex x="57.46785" y="20.7972"/>
+<vertex x="57.812709375" y="21.107659375"/>
+<vertex x="58.09168125" y="21.506609375"/>
+<vertex x="58.300409375" y="21.98623125"/>
+<vertex x="58.434559375" y="22.538690625"/>
+<vertex x="58.491090625" y="23.22435"/>
+<vertex x="58.40913125" y="23.80821875"/>
+<vertex x="58.1774" y="24.330009375"/>
+<vertex x="57.78465" y="24.82943125"/>
+<vertex x="57.271990625" y="25.26413125"/>
+<vertex x="56.727090625" y="25.35888125"/>
+<vertex x="56.17688125" y="25.29841875"/>
+<vertex x="55.6904" y="25.125040625"/>
+<vertex x="55.276290625" y="24.85076875"/>
+<vertex x="54.943159375" y="24.48761875"/>
+<vertex x="54.699659375" y="24.04763125"/>
+</polygon>
+<polygon width="0.001" layer="29">
+<vertex x="43.00866875" y="22.62686875"/>
+<vertex x="43.00356875" y="23.2241"/>
+<vertex x="43.10541875" y="23.81063125"/>
+<vertex x="43.31126875" y="24.35053125"/>
+<vertex x="43.618209375" y="24.807890625"/>
+<vertex x="44.02328125" y="25.146790625"/>
+<vertex x="44.5172" y="25.32983125"/>
+<vertex x="45.0986" y="25.390009375"/>
+<vertex x="45.658909375" y="25.32758125"/>
+<vertex x="46.08953125" y="25.142790625"/>
+<vertex x="46.40563125" y="24.836059375"/>
+<vertex x="46.65835" y="24.447340625"/>
+<vertex x="46.84441875" y="23.997259375"/>
+<vertex x="46.96055" y="23.50648125"/>
+<vertex x="47.00346875" y="22.995640625"/>
+<vertex x="46.969890625" y="22.48538125"/>
+<vertex x="46.85655" y="21.996359375"/>
+<vertex x="46.66015" y="21.54921875"/>
+<vertex x="46.29076875" y="21.04231875"/>
+<vertex x="45.86431875" y="20.68668125"/>
+<vertex x="45.421490625" y="20.50735"/>
+<vertex x="45.00296875" y="20.52936875"/>
+<vertex x="45.00296875" y="20.529109375"/>
+<vertex x="44.5093" y="20.65286875"/>
+<vertex x="44.121040625" y="20.82591875"/>
+<vertex x="43.69501875" y="21.13015"/>
+<vertex x="43.35146875" y="21.54398125"/>
+<vertex x="43.123659375" y="22.054859375"/>
+</polygon>
+<polygon width="0.001" layer="29">
+<vertex x="8.79135" y="24.10718125"/>
+<vertex x="8.58693125" y="23.502809375"/>
+<vertex x="8.59448125" y="22.63363125"/>
+<vertex x="8.68096875" y="22.017490625"/>
+<vertex x="8.829540625" y="21.54136875"/>
+<vertex x="9.02733125" y="21.234359375"/>
+<vertex x="9.261459375" y="21.125559375"/>
+<vertex x="9.781190625" y="20.78656875"/>
+<vertex x="10.209040625" y="20.52455"/>
+<vertex x="10.726340625" y="20.538109375"/>
+<vertex x="11.22503125" y="20.67416875"/>
+<vertex x="11.63666875" y="20.906309375"/>
+<vertex x="11.97391875" y="21.24418125"/>
+<vertex x="12.24945" y="21.697409375"/>
+<vertex x="12.4574" y="22.33565"/>
+<vertex x="12.53043125" y="23.04243125"/>
+<vertex x="12.46775" y="23.71095"/>
+<vertex x="12.26855" y="24.2344"/>
+<vertex x="11.794659375" y="24.8915"/>
+<vertex x="11.368009375" y="25.26966875"/>
+<vertex x="10.911140625" y="25.41478125"/>
+<vertex x="10.3466" y="25.37273125"/>
+<vertex x="9.86191875" y="25.22583125"/>
+<vertex x="9.450909375" y="24.97388125"/>
+<vertex x="9.098940625" y="24.60496875"/>
+</polygon>
+<polygon width="0.001" layer="29">
+<vertex x="20.19263125" y="22.201809375"/>
+<vertex x="20.1348" y="22.977640625"/>
+<vertex x="20.2416" y="23.99463125"/>
+<vertex x="20.37761875" y="24.390590625"/>
+<vertex x="20.572959375" y="24.71703125"/>
+<vertex x="20.8308" y="24.97806875"/>
+<vertex x="21.15431875" y="25.177840625"/>
+<vertex x="22.011109375" y="25.410109375"/>
+<vertex x="22.414740625" y="25.4505"/>
+<vertex x="22.68598125" y="25.41275"/>
+<vertex x="22.938340625" y="25.254309375"/>
+<vertex x="23.2853" y="24.93266875"/>
+<vertex x="23.78155" y="24.34093125"/>
+<vertex x="24.01728125" y="23.674259375"/>
+<vertex x="24.07481875" y="22.77148125"/>
+<vertex x="23.885090625" y="21.92961875"/>
+<vertex x="23.478609375" y="21.22771875"/>
+<vertex x="23.203640625" y="20.953959375"/>
+<vertex x="22.88591875" y="20.74481875"/>
+<vertex x="22.51326875" y="20.63176875"/>
+<vertex x="22.05635" y="20.6074"/>
+<vertex x="21.582309375" y="20.66903125"/>
+<vertex x="21.15825" y="20.813959375"/>
+<vertex x="20.69555" y="21.13861875"/>
+<vertex x="20.376609375" y="21.59501875"/>
+</polygon>
+<polygon width="0.001" layer="29">
+<vertex x="54.554409375" y="23.5428"/>
+<vertex x="54.516040625" y="22.98516875"/>
+<vertex x="54.593190625" y="22.38675"/>
+<vertex x="54.757259375" y="21.87718125"/>
+<vertex x="55.000740625" y="21.42235"/>
+<vertex x="55.30526875" y="21.049940625"/>
+<vertex x="55.652509375" y="20.78765"/>
+<vertex x="56.074440625" y="20.65163125"/>
+<vertex x="56.594709375" y="20.60828125"/>
+<vertex x="57.09771875" y="20.657009375"/>
+<vertex x="57.46785" y="20.7972"/>
+<vertex x="57.812709375" y="21.107659375"/>
+<vertex x="58.09168125" y="21.506609375"/>
+<vertex x="58.300409375" y="21.98623125"/>
+<vertex x="58.434559375" y="22.538690625"/>
+<vertex x="58.491090625" y="23.22435"/>
+<vertex x="58.40913125" y="23.80821875"/>
+<vertex x="58.1774" y="24.330009375"/>
+<vertex x="57.78465" y="24.82943125"/>
+<vertex x="57.271990625" y="25.26413125"/>
+<vertex x="56.727090625" y="25.35888125"/>
+<vertex x="56.17688125" y="25.29841875"/>
+<vertex x="55.6904" y="25.125040625"/>
+<vertex x="55.276290625" y="24.85076875"/>
+<vertex x="54.943159375" y="24.48761875"/>
+<vertex x="54.699659375" y="24.04763125"/>
+</polygon>
+</plain>
+<libraries>
+<library name="mylibrary">
+<packages>
+<package name="SK6812_REVERSE_NO_CUT">
+<smd name="4-DOUT" x="2.7" y="-1.65" dx="2" dy="1.2" layer="1" rot="R180"/>
+<smd name="3-VDD" x="2.7" y="1.65" dx="2" dy="1.2" layer="1" rot="R180"/>
+<smd name="1-GND" x="-2.7" y="-1.65" dx="2" dy="1.2" layer="1" rot="R180"/>
+<smd name="2-DIN" x="-2.7" y="1.65" dx="2" dy="1.2" layer="1" rot="R180"/>
+<wire x1="2.5" y1="-2.5" x2="-2.5" y2="-2.5" width="0.127" layer="51"/>
+<wire x1="-2.5" y1="-2.5" x2="-2.5" y2="1.6" width="0.127" layer="51"/>
+<wire x1="-2.5" y1="1.6" x2="-2.5" y2="2.5" width="0.127" layer="51"/>
+<wire x1="-2.5" y1="2.5" x2="-1.6" y2="2.5" width="0.127" layer="51"/>
+<wire x1="-1.6" y1="2.5" x2="2.5" y2="2.5" width="0.127" layer="51"/>
+<wire x1="2.5" y1="2.5" x2="2.5" y2="-2.5" width="0.127" layer="51"/>
+<wire x1="-2.7" y1="1.6" x2="-2.7" y2="2.7" width="0.127" layer="51"/>
+<wire x1="-2.7" y1="2.7" x2="2.7" y2="2.7" width="0.127" layer="51"/>
+<wire x1="2.7" y1="2.7" x2="2.7" y2="1.6" width="0.127" layer="51"/>
+<wire x1="-2.7" y1="-1.6" x2="-2.7" y2="-2.7" width="0.127" layer="51"/>
+<wire x1="-2.7" y1="-2.7" x2="2.7" y2="-2.7" width="0.127" layer="51"/>
+<wire x1="2.7" y1="-2.7" x2="2.7" y2="-1.6" width="0.127" layer="51"/>
+<text x="-1.905" y="2.894" size="0.8128" layer="25" ratio="18">&gt;NAME</text>
+<text x="-1.778" y="-3.375" size="0.4064" layer="27" ratio="10">&gt;VALUE</text>
+<polygon width="0.127" layer="51">
+<vertex x="-2.705" y="-2.705"/>
+<vertex x="-1.524" y="-2.705"/>
+<vertex x="-1.524" y="-2.624"/>
+<vertex x="-2.705" y="-1.443"/>
+</polygon>
+<circle x="0" y="0" radius="1.7204625" width="0.127" layer="51"/>
+</package>
+<package name="SW_TS09-63-25-X-260-SMT-TR">
+<text x="-3.1" y="2.75" size="1.27" layer="25">&gt;NAME</text>
+<text x="-3.1" y="-2.7" size="1.27" layer="27" align="top-left">&gt;VALUE</text>
+<wire x1="-3.3" y1="2.1" x2="3.3" y2="2.1" width="0.05" layer="39"/>
+<wire x1="3.3" y1="2.1" x2="3.3" y2="0.75" width="0.05" layer="39"/>
+<wire x1="3.3" y1="0.75" x2="4.55" y2="0.75" width="0.05" layer="39"/>
+<wire x1="4.55" y1="0.75" x2="4.55" y2="-0.75" width="0.05" layer="39"/>
+<wire x1="4.55" y1="-0.75" x2="3.3" y2="-0.75" width="0.05" layer="39"/>
+<wire x1="3.3" y1="-0.75" x2="3.3" y2="-2.1" width="0.05" layer="39"/>
+<wire x1="3.3" y1="-2.1" x2="-3.3" y2="-2.1" width="0.05" layer="39"/>
+<wire x1="-3.3" y1="-2.1" x2="-3.3" y2="-0.75" width="0.05" layer="39"/>
+<wire x1="-3.3" y1="-0.75" x2="-4.55" y2="-0.75" width="0.05" layer="39"/>
+<wire x1="-4.55" y1="-0.75" x2="-4.55" y2="0.75" width="0.05" layer="39"/>
+<wire x1="-4.55" y1="0.75" x2="-3.3" y2="0.75" width="0.05" layer="39"/>
+<wire x1="-3.3" y1="0.75" x2="-3.3" y2="2.1" width="0.05" layer="39"/>
+<wire x1="-3.05" y1="1.85" x2="-3.05" y2="-1.85" width="0.127" layer="51"/>
+<wire x1="-3.05" y1="-1.85" x2="3.05" y2="-1.85" width="0.127" layer="51"/>
+<wire x1="3.05" y1="-1.85" x2="3.05" y2="1.85" width="0.127" layer="51"/>
+<wire x1="3.05" y1="1.85" x2="-3.05" y2="1.85" width="0.127" layer="51"/>
+<wire x1="-3.05" y1="0.85" x2="-3.05" y2="1.85" width="0.127" layer="21"/>
+<wire x1="-3.05" y1="1.85" x2="3.05" y2="1.85" width="0.127" layer="21"/>
+<wire x1="3.05" y1="1.85" x2="3.05" y2="0.85" width="0.127" layer="21"/>
+<wire x1="-3.05" y1="-0.85" x2="-3.05" y2="-1.85" width="0.127" layer="21"/>
+<wire x1="-3.05" y1="-1.85" x2="3.05" y2="-1.85" width="0.127" layer="21"/>
+<wire x1="3.05" y1="-1.85" x2="3.05" y2="-0.85" width="0.127" layer="21"/>
+<smd name="1" x="-3.75" y="0" dx="1.1" dy="1" layer="1"/>
+<smd name="2" x="3.75" y="0" dx="1.1" dy="1" layer="1"/>
+</package>
+<package name="SOIC08_JEDEC_150MIL">
+<description>&lt;B&gt;Small Outline Narrow Plastic Gull Wing&lt;/B&gt;&lt;p&gt;
+150-mil body</description>
+<wire x1="-2.9" y1="3.9" x2="2.9" y2="3.9" width="0.1016" layer="39"/>
+<wire x1="2.9" y1="3.9" x2="2.9" y2="-3.9" width="0.1016" layer="39"/>
+<wire x1="2.9" y1="-3.9" x2="-2.9" y2="-3.9" width="0.1016" layer="39"/>
+<wire x1="-2.9" y1="-3.9" x2="-2.9" y2="3.9" width="0.1016" layer="39"/>
+<wire x1="2.4" y1="1.9" x2="2.4" y2="-1.9" width="0.2032" layer="51"/>
+<wire x1="2.4" y1="-1.9" x2="-2.4" y2="-1.9" width="0.2032" layer="51"/>
+<wire x1="-2.4" y1="-1.9" x2="-2.4" y2="1.9" width="0.2032" layer="51"/>
+<wire x1="-2.4" y1="1.9" x2="2.4" y2="1.9" width="0.2032" layer="51"/>
+<smd name="2" x="-0.635" y="-2.6" dx="0.6" dy="2.2" layer="1"/>
+<smd name="7" x="-0.635" y="2.6" dx="0.6" dy="2.2" layer="1"/>
+<smd name="1" x="-1.905" y="-2.6" dx="0.6" dy="2.2" layer="1"/>
+<smd name="3" x="0.635" y="-2.6" dx="0.6" dy="2.2" layer="1"/>
+<smd name="4" x="1.905" y="-2.6" dx="0.6" dy="2.2" layer="1"/>
+<smd name="8" x="-1.905" y="2.6" dx="0.6" dy="2.2" layer="1"/>
+<smd name="6" x="0.635" y="2.6" dx="0.6" dy="2.2" layer="1"/>
+<smd name="5" x="1.905" y="2.6" dx="0.6" dy="2.2" layer="1"/>
+<text x="-2.8257" y="-1.905" size="1.4224" layer="25" ratio="9" rot="R90">&gt;NAME</text>
+<text x="4.0958" y="-1.905" size="1.4224" layer="27" ratio="9" rot="R90">&gt;VALUE</text>
+<rectangle x1="-2.1501" y1="-3.1001" x2="-1.6599" y2="-2" layer="51"/>
+<rectangle x1="-0.8801" y1="-3.1001" x2="-0.3899" y2="-2" layer="51"/>
+<rectangle x1="0.3899" y1="-3.1001" x2="0.8801" y2="-2" layer="51"/>
+<rectangle x1="1.6599" y1="-3.1001" x2="2.1501" y2="-2" layer="51"/>
+<rectangle x1="1.6599" y1="2" x2="2.1501" y2="3.1001" layer="51"/>
+<rectangle x1="0.3899" y1="2" x2="0.8801" y2="3.1001" layer="51"/>
+<rectangle x1="-0.8801" y1="2" x2="-0.3899" y2="3.1001" layer="51"/>
+<rectangle x1="-2.1501" y1="2" x2="-1.6599" y2="3.1001" layer="51"/>
+<rectangle x1="-1" y1="-1" x2="1" y2="1" layer="35"/>
+<circle x="-2.11" y="-1.04" radius="0.1" width="0.1524" layer="51"/>
+</package>
+<package name="SAO_SMD">
+<wire x1="-1" y1="6.5" x2="7" y2="6.5" width="0.127" layer="21"/>
+<wire x1="7" y1="6.5" x2="7" y2="1" width="0.127" layer="21"/>
+<wire x1="7" y1="1" x2="-1" y2="1" width="0.127" layer="21"/>
+<wire x1="-1" y1="1" x2="-1" y2="6.5" width="0.127" layer="21"/>
+<polygon width="0.127" layer="21">
+<vertex x="1.5" y="6.5"/>
+<vertex x="1.5" y="7.5"/>
+<vertex x="2" y="8"/>
+<vertex x="4" y="8"/>
+<vertex x="4.5" y="7.5"/>
+<vertex x="4.5" y="6.5"/>
+</polygon>
+<smd name="GPIO2" x="0.5" y="1.5" dx="1" dy="3" layer="1"/>
+<smd name="SCL" x="3" y="1.5" dx="1" dy="3" layer="1"/>
+<smd name="GND" x="5.5" y="1.5" dx="1" dy="3" layer="1"/>
+<smd name="GPIO1" x="0.5" y="6" dx="1" dy="3" layer="1"/>
+<smd name="SDA" x="3" y="6" dx="1" dy="3" layer="1"/>
+<smd name="VCC" x="5.5" y="6" dx="1" dy="3" layer="1"/>
+</package>
+</packages>
+</library>
+<library name="adafruit" urn="urn:adsk.eagle:library:420">
+<packages>
+<package name="CR2032-SMD" urn="urn:adsk.eagle:footprint:6240205/1" library_version="2">
+<wire x1="-15.24" y1="-2.54" x2="-10.16" y2="-2.54" width="0.127" layer="21"/>
+<wire x1="-10.16" y1="-2.54" x2="-10.16" y2="-4.572" width="0.127" layer="21"/>
+<wire x1="-10.16" y1="-4.572" x2="-4.826" y2="-10.16" width="0.127" layer="21"/>
+<wire x1="-4.826" y1="-10.16" x2="5.08" y2="-10.16" width="0.127" layer="21"/>
+<wire x1="5.08" y1="-10.16" x2="10.16" y2="-4.826" width="0.127" layer="21"/>
+<wire x1="10.16" y1="-4.826" x2="10.16" y2="-2.54" width="0.127" layer="21"/>
+<wire x1="10.16" y1="-2.54" x2="15.24" y2="-2.54" width="0.127" layer="21"/>
+<wire x1="15.24" y1="-2.54" x2="15.24" y2="2.54" width="0.127" layer="21"/>
+<wire x1="15.24" y1="2.54" x2="10.16" y2="2.54" width="0.127" layer="21"/>
+<wire x1="10.16" y1="2.54" x2="10.16" y2="9.652" width="0.127" layer="21"/>
+<wire x1="10.16" y1="9.652" x2="5.842" y2="9.652" width="0.127" layer="21"/>
+<wire x1="5.842" y1="9.652" x2="3.302" y2="6.604" width="0.127" layer="21"/>
+<wire x1="3.302" y1="6.604" x2="-3.048" y2="6.604" width="0.127" layer="21"/>
+<wire x1="-3.048" y1="6.604" x2="-5.334" y2="9.652" width="0.127" layer="21"/>
+<wire x1="-5.334" y1="9.652" x2="-10.16" y2="9.652" width="0.127" layer="21"/>
+<wire x1="-10.16" y1="9.652" x2="-10.16" y2="2.54" width="0.127" layer="21"/>
+<wire x1="-10.16" y1="2.54" x2="-15.24" y2="2.54" width="0.127" layer="21"/>
+<wire x1="-15.24" y1="2.54" x2="-15.24" y2="-2.54" width="0.127" layer="21"/>
+<circle x="-12.954" y="0" radius="0.9158" width="0.127" layer="21"/>
+<circle x="12.7" y="0.254" radius="0.9158" width="0.127" layer="21"/>
+<smd name="-" x="0" y="0" dx="4.064" dy="4.064" layer="1"/>
+<smd name="+$1" x="-12.7" y="0" dx="5.08" dy="5.08" layer="1"/>
+<smd name="+$2" x="12.7" y="0" dx="5.08" dy="5.08" layer="1"/>
+<text x="-3.556" y="10.302" size="1.6764" layer="25" font="vector">&gt;NAME</text>
+<text x="-4.318" y="-12.35" size="1.6764" layer="27" font="vector">&gt;VALUE</text>
+<polygon width="0.127" layer="29">
+<vertex x="-9" y="0" curve="-90"/>
+<vertex x="0" y="9" curve="-90"/>
+<vertex x="9" y="0" curve="-90"/>
+<vertex x="0" y="-9" curve="-90"/>
+</polygon>
+</package>
+</packages>
+<packages3d>
+<package3d name="CR2032-SMD" urn="urn:adsk.eagle:package:6240848/1" type="box" library_version="2">
+<packageinstances>
+<packageinstance name="CR2032-SMD"/>
+</packageinstances>
+</package3d>
+</packages3d>
+</library>
+</libraries>
+<attributes>
+</attributes>
+<variantdefs>
+</variantdefs>
+<classes>
+<class number="0" name="default" width="0" drill="0">
+</class>
+</classes>
+<designrules name="default *">
+<description language="de">&lt;b&gt;EAGLE Design Rules&lt;/b&gt;
+&lt;p&gt;
+Die Standard-Design-Rules sind so gewählt, dass sie für 
+die meisten Anwendungen passen. Sollte ihre Platine 
+besondere Anforderungen haben, treffen Sie die erforderlichen
+Einstellungen hier und speichern die Design Rules unter 
+einem neuen Namen ab.</description>
+<description language="en">&lt;b&gt;EAGLE Design Rules&lt;/b&gt;
+&lt;p&gt;
+The default Design Rules have been set to cover
+a wide range of applications. Your particular design
+may have different requirements, so please make the
+necessary adjustments and save your customized
+design rules under a new name.</description>
+<param name="layerSetup" value="(1*16)"/>
+<param name="mtCopper" value="0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm"/>
+<param name="mtIsolate" value="1.5mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm"/>
+<param name="mdWireWire" value="6mil"/>
+<param name="mdWirePad" value="6mil"/>
+<param name="mdWireVia" value="6mil"/>
+<param name="mdPadPad" value="6mil"/>
+<param name="mdPadVia" value="6mil"/>
+<param name="mdViaVia" value="6mil"/>
+<param name="mdSmdPad" value="6mil"/>
+<param name="mdSmdVia" value="6mil"/>
+<param name="mdSmdSmd" value="6mil"/>
+<param name="mdViaViaSameLayer" value="6mil"/>
+<param name="mnLayersViaInSmd" value="2"/>
+<param name="mdCopperDimension" value="0mil"/>
+<param name="mdDrill" value="0mil"/>
+<param name="mdSmdStop" value="0mil"/>
+<param name="msWidth" value="6mil"/>
+<param name="msDrill" value="0.35mm"/>
+<param name="msMicroVia" value="9.99mm"/>
+<param name="msBlindViaRatio" value="0.5"/>
+<param name="rvPadTop" value="0.25"/>
+<param name="rvPadInner" value="0.25"/>
+<param name="rvPadBottom" value="0.25"/>
+<param name="rvViaOuter" value="0.25"/>
+<param name="rvViaInner" value="0.25"/>
+<param name="rvMicroViaOuter" value="0.25"/>
+<param name="rvMicroViaInner" value="0.25"/>
+<param name="rlMinPadTop" value="10mil"/>
+<param name="rlMaxPadTop" value="20mil"/>
+<param name="rlMinPadInner" value="10mil"/>
+<param name="rlMaxPadInner" value="20mil"/>
+<param name="rlMinPadBottom" value="10mil"/>
+<param name="rlMaxPadBottom" value="20mil"/>
+<param name="rlMinViaOuter" value="8mil"/>
+<param name="rlMaxViaOuter" value="20mil"/>
+<param name="rlMinViaInner" value="8mil"/>
+<param name="rlMaxViaInner" value="20mil"/>
+<param name="rlMinMicroViaOuter" value="4mil"/>
+<param name="rlMaxMicroViaOuter" value="20mil"/>
+<param name="rlMinMicroViaInner" value="4mil"/>
+<param name="rlMaxMicroViaInner" value="20mil"/>
+<param name="psTop" value="-1"/>
+<param name="psBottom" value="-1"/>
+<param name="psFirst" value="-1"/>
+<param name="psElongationLong" value="100"/>
+<param name="psElongationOffset" value="100"/>
+<param name="mvStopFrame" value="1"/>
+<param name="mvCreamFrame" value="0"/>
+<param name="mlMinStopFrame" value="4mil"/>
+<param name="mlMaxStopFrame" value="4mil"/>
+<param name="mlMinCreamFrame" value="0mil"/>
+<param name="mlMaxCreamFrame" value="0mil"/>
+<param name="mlViaStopLimit" value="0mil"/>
+<param name="srRoundness" value="0"/>
+<param name="srMinRoundness" value="0mil"/>
+<param name="srMaxRoundness" value="0mil"/>
+<param name="slThermalIsolate" value="10mil"/>
+<param name="slThermalsForVias" value="0"/>
+<param name="dpMaxLengthDifference" value="10mm"/>
+<param name="dpGapFactor" value="2.5"/>
+<param name="checkAngle" value="0"/>
+<param name="checkFont" value="1"/>
+<param name="checkRestrict" value="1"/>
+<param name="checkStop" value="0"/>
+<param name="checkValues" value="0"/>
+<param name="checkNames" value="1"/>
+<param name="checkWireStubs" value="1"/>
+<param name="checkPolygonWidth" value="0"/>
+<param name="useDiameter" value="13"/>
+<param name="maxErrors" value="50"/>
+</designrules>
+<autorouter>
+<pass name="Default">
+<param name="RoutingGrid" value="50mil"/>
+<param name="AutoGrid" value="1"/>
+<param name="Efforts" value="0"/>
+<param name="TopRouterVariant" value="1"/>
+<param name="tpViaShape" value="round"/>
+<param name="PrefDir.1" value="a"/>
+<param name="PrefDir.2" value="0"/>
+<param name="PrefDir.3" value="0"/>
+<param name="PrefDir.4" value="0"/>
+<param name="PrefDir.5" value="0"/>
+<param name="PrefDir.6" value="0"/>
+<param name="PrefDir.7" value="0"/>
+<param name="PrefDir.8" value="0"/>
+<param name="PrefDir.9" value="0"/>
+<param name="PrefDir.10" value="0"/>
+<param name="PrefDir.11" value="0"/>
+<param name="PrefDir.12" value="0"/>
+<param name="PrefDir.13" value="0"/>
+<param name="PrefDir.14" value="0"/>
+<param name="PrefDir.15" value="0"/>
+<param name="PrefDir.16" value="a"/>
+<param name="cfVia" value="8"/>
+<param name="cfNonPref" value="5"/>
+<param name="cfChangeDir" value="2"/>
+<param name="cfOrthStep" value="2"/>
+<param name="cfDiagStep" value="3"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="1"/>
+<param name="cfMalusStep" value="1"/>
+<param name="cfPadImpact" value="4"/>
+<param name="cfSmdImpact" value="4"/>
+<param name="cfBusImpact" value="0"/>
+<param name="cfHugging" value="3"/>
+<param name="cfAvoid" value="4"/>
+<param name="cfPolygon" value="10"/>
+<param name="cfBase.1" value="0"/>
+<param name="cfBase.2" value="1"/>
+<param name="cfBase.3" value="1"/>
+<param name="cfBase.4" value="1"/>
+<param name="cfBase.5" value="1"/>
+<param name="cfBase.6" value="1"/>
+<param name="cfBase.7" value="1"/>
+<param name="cfBase.8" value="1"/>
+<param name="cfBase.9" value="1"/>
+<param name="cfBase.10" value="1"/>
+<param name="cfBase.11" value="1"/>
+<param name="cfBase.12" value="1"/>
+<param name="cfBase.13" value="1"/>
+<param name="cfBase.14" value="1"/>
+<param name="cfBase.15" value="1"/>
+<param name="cfBase.16" value="0"/>
+<param name="mnVias" value="20"/>
+<param name="mnSegments" value="9999"/>
+<param name="mnExtdSteps" value="9999"/>
+<param name="mnRipupLevel" value="10"/>
+<param name="mnRipupSteps" value="100"/>
+<param name="mnRipupTotal" value="100"/>
+</pass>
+<pass name="Follow-me" refer="Default" active="yes">
+</pass>
+<pass name="Busses" refer="Default" active="yes">
+<param name="cfNonPref" value="4"/>
+<param name="cfBusImpact" value="4"/>
+<param name="cfHugging" value="0"/>
+<param name="mnVias" value="0"/>
+</pass>
+<pass name="Route" refer="Default" active="yes">
+</pass>
+<pass name="Optimize1" refer="Default" active="yes">
+<param name="cfVia" value="99"/>
+<param name="cfExtdStep" value="10"/>
+<param name="cfHugging" value="1"/>
+<param name="mnExtdSteps" value="1"/>
+<param name="mnRipupLevel" value="0"/>
+</pass>
+<pass name="Optimize2" refer="Optimize1" active="yes">
+<param name="cfNonPref" value="0"/>
+<param name="cfChangeDir" value="6"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="2"/>
+<param name="cfMalusStep" value="2"/>
+<param name="cfPadImpact" value="2"/>
+<param name="cfSmdImpact" value="2"/>
+<param name="cfHugging" value="0"/>
+</pass>
+<pass name="Optimize3" refer="Optimize2" active="yes">
+<param name="cfChangeDir" value="8"/>
+<param name="cfPadImpact" value="0"/>
+<param name="cfSmdImpact" value="0"/>
+</pass>
+<pass name="Optimize4" refer="Optimize3" active="yes">
+<param name="cfChangeDir" value="25"/>
+</pass>
+</autorouter>
+<elements>
+<element name="D1" library="mylibrary" package="SK6812_REVERSE_NO_CUT" value="SK6812_5050_REVERSEMOUNTREVERSE_NO_CUT" x="56.515" y="22.86" smashed="yes" rot="MR0">
+<attribute name="NAME" x="58.42" y="25.754" size="0.8128" layer="26" ratio="18" rot="MR0"/>
+<attribute name="VALUE" x="58.293" y="19.485" size="0.4064" layer="28" ratio="10" rot="MR0"/>
+</element>
+<element name="D2" library="mylibrary" package="SK6812_REVERSE_NO_CUT" value="SK6812_5050_REVERSEMOUNTREVERSE_NO_CUT" x="45.085" y="22.86" smashed="yes" rot="MR0">
+<attribute name="NAME" x="46.99" y="25.754" size="0.8128" layer="26" ratio="18" rot="MR0"/>
+<attribute name="VALUE" x="46.863" y="19.485" size="0.4064" layer="28" ratio="10" rot="MR0"/>
+</element>
+<element name="D3" library="mylibrary" package="SK6812_REVERSE_NO_CUT" value="SK6812_5050_REVERSEMOUNTREVERSE_NO_CUT" x="33.655" y="22.86" smashed="yes" rot="MR0">
+<attribute name="NAME" x="35.56" y="25.754" size="0.8128" layer="26" ratio="18" rot="MR0"/>
+<attribute name="VALUE" x="35.433" y="19.485" size="0.4064" layer="28" ratio="10" rot="MR0"/>
+</element>
+<element name="D4" library="mylibrary" package="SK6812_REVERSE_NO_CUT" value="SK6812_5050_REVERSEMOUNTREVERSE_NO_CUT" x="22.225" y="22.86" smashed="yes" rot="MR0">
+<attribute name="NAME" x="24.13" y="25.754" size="0.8128" layer="26" ratio="18" rot="MR0"/>
+<attribute name="VALUE" x="24.003" y="19.485" size="0.4064" layer="28" ratio="10" rot="MR0"/>
+</element>
+<element name="D5" library="mylibrary" package="SK6812_REVERSE_NO_CUT" value="SK6812_5050_REVERSEMOUNTREVERSE_NO_CUT" x="10.541" y="22.86" smashed="yes" rot="MR0">
+<attribute name="NAME" x="12.446" y="25.754" size="0.8128" layer="26" ratio="18" rot="MR0"/>
+<attribute name="VALUE" x="12.319" y="19.485" size="0.4064" layer="28" ratio="10" rot="MR0"/>
+</element>
+<element name="S1" library="mylibrary" package="SW_TS09-63-25-X-260-SMT-TR" value="TS09-63-25-X-260-SMT-TR" x="89.535" y="28.575" smashed="yes" rot="MR90">
+<attribute name="MANUFACTURER" value="CUI Devices" x="60.325" y="70.485" size="1.778" layer="28" rot="MR90" display="off"/>
+<attribute name="MAXIMUM_PACKAGE_HEIGHT" value="2.5 mm" x="60.325" y="70.485" size="1.778" layer="28" rot="MR90" display="off"/>
+<attribute name="NAME" x="92.285" y="25.475" size="1.27" layer="26" rot="MR90"/>
+<attribute name="PARTREV" value="1.0" x="60.325" y="70.485" size="1.778" layer="28" rot="MR90" display="off"/>
+<attribute name="STANDARD" value="Manufacturer Recommendations" x="60.325" y="70.485" size="1.778" layer="28" rot="MR90" display="off"/>
+<attribute name="VALUE" x="86.835" y="25.475" size="1.27" layer="28" rot="MR90" align="top-left"/>
+</element>
+<element name="U$1" library="mylibrary" package="SOIC08_JEDEC_150MIL" value="ATTINYX02" x="73.66" y="29.845" smashed="yes" rot="MR0">
+<attribute name="NAME" x="76.4857" y="27.94" size="1.4224" layer="26" ratio="9" rot="MR90"/>
+<attribute name="VALUE" x="69.5642" y="27.94" size="1.4224" layer="28" ratio="9" rot="MR90"/>
+</element>
+<element name="U$2" library="mylibrary" package="SAO_SMD" value="SAO" x="74.295" y="53.975" smashed="yes" rot="MR180"/>
+<element name="U$5" library="adafruit" library_urn="urn:adsk.eagle:library:420" package="CR2032-SMD" package3d_urn="urn:adsk.eagle:package:6240848/1" value="" x="46.99" y="55.88" smashed="yes" rot="MR0">
+<attribute name="NAME" x="50.546" y="66.182" size="1.6764" layer="26" font="vector" rot="MR0"/>
+<attribute name="VALUE" x="51.308" y="43.53" size="1.6764" layer="28" font="vector" rot="MR0"/>
+</element>
+</elements>
+<signals>
+<signal name="GND">
+<contactref element="D1" pad="1-GND"/>
+<contactref element="D2" pad="1-GND"/>
+<contactref element="U$1" pad="8"/>
+<contactref element="S1" pad="2"/>
+<contactref element="U$5" pad="-"/>
+<contactref element="D3" pad="1-GND"/>
+<contactref element="D4" pad="1-GND"/>
+<contactref element="D5" pad="1-GND"/>
+<contactref element="U$2" pad="GND"/>
+<wire x1="15.24" y1="19.685" x2="14.264409375" y2="20.660590625" width="0.1524" layer="16"/>
+<wire x1="23.495" y1="19.685" x2="15.24" y2="19.685" width="0.1524" layer="16"/>
+<wire x1="24.765" y1="20.955" x2="23.495" y2="19.685" width="0.1524" layer="16"/>
+<wire x1="14.264409375" y1="20.660590625" x2="13.241" y2="21.21" width="0.1524" layer="16"/>
+<wire x1="24.765" y1="20.955" x2="24.925" y2="21.21" width="0.1524" layer="16"/>
+<wire x1="34.925" y1="19.685" x2="36.195" y2="20.955" width="0.1524" layer="16"/>
+<wire x1="23.495" y1="19.685" x2="34.925" y2="19.685" width="0.1524" layer="16"/>
+<wire x1="36.195" y1="20.955" x2="36.355" y2="21.21" width="0.1524" layer="16"/>
+<wire x1="46.355" y1="19.685" x2="47.625" y2="20.955" width="0.1524" layer="16"/>
+<wire x1="34.925" y1="19.685" x2="46.355" y2="19.685" width="0.1524" layer="16"/>
+<wire x1="47.625" y1="20.955" x2="47.785" y2="21.21" width="0.1524" layer="16"/>
+<wire x1="57.785" y1="19.685" x2="59.055" y2="20.955" width="0.1524" layer="16"/>
+<wire x1="49.53" y1="19.685" x2="57.785" y2="19.685" width="0.1524" layer="16"/>
+<wire x1="48.26" y1="20.955" x2="49.53" y2="19.685" width="0.1524" layer="16"/>
+<wire x1="59.055" y1="20.955" x2="59.215" y2="21.21" width="0.1524" layer="16"/>
+<wire x1="48.26" y1="20.955" x2="47.785" y2="21.21" width="0.1524" layer="16"/>
+<wire x1="75.565" y1="32.385" x2="81.915" y2="32.385" width="0.1524" layer="16"/>
+<wire x1="81.915" y1="32.385" x2="89.535" y2="32.385" width="0.1524" layer="16"/>
+<wire x1="75.565" y1="32.385" x2="75.565" y2="32.445" width="0.1524" layer="16"/>
+<wire x1="81.915" y1="50.165" x2="80.01" y2="52.07" width="0.1524" layer="16"/>
+<wire x1="81.915" y1="32.385" x2="81.915" y2="50.165" width="0.1524" layer="16"/>
+<wire x1="80.01" y1="52.07" x2="79.795" y2="52.475" width="0.1524" layer="16"/>
+<wire x1="46.99" y1="67.31" x2="46.99" y2="55.88" width="1.016" layer="16"/>
+<wire x1="65.405" y1="67.31" x2="46.99" y2="67.31" width="1.016" layer="16"/>
+<wire x1="80.01" y1="52.705" x2="65.405" y2="67.31" width="0.1524" layer="16"/>
+<wire x1="80.01" y1="52.705" x2="79.795" y2="52.475" width="0.1524" layer="16"/>
+<wire x1="59.69" y1="21.59" x2="90.805" y2="21.59" width="0.1524" layer="16"/>
+<wire x1="93.345" y1="32.385" x2="93.345" y2="24.13" width="0.1524" layer="16"/>
+<wire x1="89.535" y1="32.385" x2="93.345" y2="32.385" width="0.1524" layer="16"/>
+<wire x1="59.69" y1="21.59" x2="59.215" y2="21.21" width="0.1524" layer="16"/>
+<wire x1="89.535" y1="32.385" x2="89.535" y2="32.325" width="0.1524" layer="16"/>
+<wire x1="90.805" y1="21.59" x2="93.345" y2="24.13" width="0.1524" layer="16"/>
+</signal>
+<signal name="VDD1">
+<contactref element="D1" pad="3-VDD"/>
+<contactref element="D2" pad="3-VDD"/>
+<contactref element="U$1" pad="4"/>
+<contactref element="D3" pad="3-VDD"/>
+<contactref element="D4" pad="3-VDD"/>
+<contactref element="D5" pad="3-VDD"/>
+<wire x1="9.525" y1="26.035" x2="8" y2="24.51" width="0.1524" layer="16"/>
+<wire x1="17.78" y1="26.035" x2="9.525" y2="26.035" width="0.1524" layer="16"/>
+<wire x1="19.05" y1="24.765" x2="17.78" y2="26.035" width="0.1524" layer="16"/>
+<wire x1="8" y1="24.51" x2="7.841" y2="24.51" width="0.1524" layer="16"/>
+<wire x1="19.05" y1="24.765" x2="19.525" y2="24.51" width="0.1524" layer="16"/>
+<wire x1="29.21" y1="26.035" x2="30.48" y2="24.765" width="0.1524" layer="16"/>
+<wire x1="17.78" y1="26.035" x2="29.21" y2="26.035" width="0.1524" layer="16"/>
+<wire x1="30.48" y1="24.765" x2="30.955" y2="24.51" width="0.1524" layer="16"/>
+<wire x1="40.64" y1="26.035" x2="41.91" y2="24.765" width="0.1524" layer="16"/>
+<wire x1="29.21" y1="26.035" x2="40.64" y2="26.035" width="0.1524" layer="16"/>
+<wire x1="41.91" y1="24.765" x2="42.385" y2="24.51" width="0.1524" layer="16"/>
+<wire x1="52.07" y1="26.035" x2="53.34" y2="24.765" width="0.1524" layer="16"/>
+<wire x1="40.64" y1="26.035" x2="52.07" y2="26.035" width="0.1524" layer="16"/>
+<wire x1="53.34" y1="24.765" x2="53.815" y2="24.51" width="0.1524" layer="16"/>
+<wire x1="71.12" y1="26.035" x2="71.755" y2="26.67" width="0.1524" layer="16"/>
+<wire x1="52.07" y1="26.035" x2="71.12" y2="26.035" width="0.1524" layer="16"/>
+<wire x1="71.755" y1="26.67" x2="71.755" y2="27.245" width="0.1524" layer="16"/>
+</signal>
+<signal name="N$2">
+<contactref element="D1" pad="4-DOUT"/>
+<contactref element="D2" pad="2-DIN"/>
+<wire x1="50.8" y1="21.59" x2="48.26" y2="24.13" width="0.1524" layer="16"/>
+<wire x1="53.34" y1="21.59" x2="50.8" y2="21.59" width="0.1524" layer="16"/>
+<wire x1="48.26" y1="24.13" x2="47.785" y2="24.51" width="0.1524" layer="16"/>
+<wire x1="53.34" y1="21.59" x2="53.815" y2="21.21" width="0.1524" layer="16"/>
+</signal>
+<signal name="N$3">
+<contactref element="U$1" pad="7"/>
+<contactref element="D1" pad="2-DIN"/>
+<wire x1="71.755" y1="24.13" x2="59.595" y2="24.13" width="0.1524" layer="16"/>
+<wire x1="59.215" y1="24.51" x2="59.595" y2="24.13" width="0.1524" layer="16"/>
+<wire x1="72.39" y1="24.765" x2="71.755" y2="24.13" width="0.1524" layer="16"/>
+<wire x1="72.39" y1="28.575" x2="72.39" y2="24.765" width="0.1524" layer="16"/>
+<wire x1="74.295" y1="32.445" x2="72.39" y2="28.575" width="0.1524" layer="16"/>
+</signal>
+<signal name="N$7">
+<contactref element="U$1" pad="3"/>
+<contactref element="S1" pad="1"/>
+<wire x1="74.295" y1="24.765" x2="89.535" y2="24.765" width="0.1524" layer="16"/>
+<wire x1="73.025" y1="26.035" x2="74.295" y2="24.765" width="0.1524" layer="16"/>
+<wire x1="89.535" y1="24.765" x2="89.535" y2="24.825" width="0.1524" layer="16"/>
+<wire x1="73.025" y1="26.035" x2="73.025" y2="27.245" width="0.1524" layer="16"/>
+</signal>
+<signal name="VCC1">
+<contactref element="U$5" pad="+$1"/>
+<contactref element="U$1" pad="1"/>
+<contactref element="U$5" pad="+$2"/>
+<contactref element="U$2" pad="VCC"/>
+<wire x1="79.795" y1="47.975" x2="79.795" y2="48.61" width="0.1524" layer="16"/>
+<wire x1="79.795" y1="48.61" x2="78.24" y2="50.165" width="0.1524" layer="16"/>
+<wire x1="34.29" y1="48.26" x2="41.5925" y2="40.9575" width="0.1524" layer="16"/>
+<wire x1="34.29" y1="48.26" x2="34.29" y2="55.88" width="0.1524" layer="16"/>
+<wire x1="63.5" y1="50.165" x2="59.69" y2="46.355" width="0.1524" layer="16"/>
+<wire x1="54.2925" y1="40.9575" x2="59.69" y2="46.355" width="0.1524" layer="16"/>
+<wire x1="63.5" y1="50.165" x2="78.24" y2="50.165" width="0.1524" layer="16"/>
+<wire x1="59.69" y1="46.355" x2="59.69" y2="55.88" width="0.1524" layer="16"/>
+<wire x1="41.5925" y1="40.9575" x2="54.2925" y2="40.9575" width="0.1524" layer="16"/>
+<wire x1="75.565" y1="27.245" x2="74.93" y2="29.845" width="0.1524" layer="16"/>
+<wire x1="74.93" y1="42.545" x2="79.795" y2="47.975" width="0.1524" layer="16"/>
+<wire x1="74.93" y1="29.845" x2="74.93" y2="42.545" width="0.1524" layer="16"/>
+</signal>
+<signal name="N$5">
+<contactref element="D3" pad="4-DOUT"/>
+<contactref element="D4" pad="2-DIN"/>
+<wire x1="27.94" y1="21.59" x2="25.4" y2="24.13" width="0.1524" layer="16"/>
+<wire x1="30.48" y1="21.59" x2="27.94" y2="21.59" width="0.1524" layer="16"/>
+<wire x1="25.4" y1="24.13" x2="24.925" y2="24.51" width="0.1524" layer="16"/>
+<wire x1="30.48" y1="21.59" x2="30.955" y2="21.21" width="0.1524" layer="16"/>
+</signal>
+<signal name="N$8">
+<contactref element="D4" pad="4-DOUT"/>
+<contactref element="D5" pad="2-DIN"/>
+<wire x1="16.51" y1="21.59" x2="14.986" y2="23.114" width="0.1524" layer="16"/>
+<wire x1="19.05" y1="21.59" x2="16.51" y2="21.59" width="0.1524" layer="16"/>
+<wire x1="14.986" y1="23.114" x2="13.241" y2="24.51" width="0.1524" layer="16"/>
+<wire x1="19.05" y1="21.59" x2="19.525" y2="21.21" width="0.1524" layer="16"/>
+</signal>
+<signal name="N$6">
+<contactref element="D2" pad="4-DOUT"/>
+<contactref element="D3" pad="2-DIN"/>
+<wire x1="39.37" y1="21.59" x2="36.83" y2="24.13" width="0.1524" layer="16"/>
+<wire x1="41.91" y1="21.59" x2="39.37" y2="21.59" width="0.1524" layer="16"/>
+<wire x1="36.83" y1="24.13" x2="36.355" y2="24.51" width="0.1524" layer="16"/>
+<wire x1="41.91" y1="21.59" x2="42.385" y2="21.21" width="0.1524" layer="16"/>
+</signal>
+<signal name="N$110">
+<contactref element="U$1" pad="6"/>
+<contactref element="U$2" pad="GPIO1"/>
+<wire x1="73.025" y1="47.625" x2="73.025" y2="32.445" width="0.1524" layer="16"/>
+<wire x1="74.93" y1="47.625" x2="73.025" y2="47.625" width="0.1524" layer="16"/>
+<wire x1="74.93" y1="47.625" x2="74.795" y2="47.975" width="0.1524" layer="16"/>
+</signal>
+<signal name="N$1">
+<polygon width="0.001" layer="1" rank="0">
+<vertex x="73.55413125" y="15.63383125"/>
+<vertex x="73.52583125" y="16.358809375"/>
+<vertex x="73.59083125" y="16.46903125"/>
+<vertex x="73.72431875" y="16.490240625"/>
+<vertex x="73.97958125" y="16.36176875"/>
+<vertex x="74.24135" y="16.060290625"/>
+<vertex x="74.563040625" y="15.707690625"/>
+<vertex x="75.06816875" y="15.594759375"/>
+<vertex x="75.515740625" y="15.5121"/>
+<vertex x="75.603790625" y="15.429359375"/>
+<vertex x="75.6286" y="15.30491875"/>
+<vertex x="75.589740625" y="15.10491875"/>
+<vertex x="75.496309375" y="14.973990625"/>
+<vertex x="75.373" y="14.818540625"/>
+<vertex x="75.451359375" y="14.60668125"/>
+<vertex x="76.282359375" y="13.920959375"/>
+<vertex x="77.003909375" y="13.481959375"/>
+<vertex x="77.503459375" y="13.358090625"/>
+<vertex x="77.697190625" y="13.41668125"/>
+<vertex x="77.86806875" y="13.5569"/>
+<vertex x="78.184840625" y="14.08595"/>
+<vertex x="78.3456" y="14.510609375"/>
+<vertex x="78.42741875" y="15.11411875"/>
+<vertex x="78.4372" y="18.21513125"/>
+<vertex x="78.37135" y="21.08756875"/>
+<vertex x="78.30633125" y="21.655009375"/>
+<vertex x="78.205690625" y="21.867740625"/>
+<vertex x="78.060790625" y="22.205159375"/>
+<vertex x="78.00828125" y="22.78915"/>
+<vertex x="78.050059375" y="23.405790625"/>
+<vertex x="78.188040625" y="23.841159375"/>
+<vertex x="78.31818125" y="24.354240625"/>
+<vertex x="78.341990625" y="25.42503125"/>
+<vertex x="78.376390625" y="26.913309375"/>
+<vertex x="78.589940625" y="27.033840625"/>
+<vertex x="79.06503125" y="27.07866875"/>
+<vertex x="79.4286" y="27.070359375"/>
+<vertex x="79.62496875" y="27.015159375"/>
+<vertex x="79.71936875" y="26.867690625"/>
+<vertex x="79.77703125" y="26.58258125"/>
+<vertex x="79.86048125" y="25.667559375"/>
+<vertex x="79.901009375" y="25.358559375"/>
+<vertex x="79.996140625" y="25.2039"/>
+<vertex x="80.07051875" y="24.99775"/>
+<vertex x="80.041890625" y="24.513690625"/>
+<vertex x="79.918109375" y="24.00013125"/>
+<vertex x="79.70925" y="23.80438125"/>
+<vertex x="79.5368" y="23.6888"/>
+<vertex x="79.46506875" y="23.50056875"/>
+<vertex x="79.385340625" y="23.313809375"/>
+<vertex x="79.16876875" y="23.218340625"/>
+<vertex x="78.92233125" y="23.116690625"/>
+<vertex x="78.8281" y="22.94476875"/>
+<vertex x="78.891509375" y="22.764840625"/>
+<vertex x="79.11803125" y="22.63918125"/>
+<vertex x="79.40801875" y="22.601059375"/>
+<vertex x="79.59666875" y="22.66891875"/>
+<vertex x="79.6989" y="22.855859375"/>
+<vertex x="79.729659375" y="23.174959375"/>
+<vertex x="79.80771875" y="23.55436875"/>
+<vertex x="80.011590625" y="23.73615"/>
+<vertex x="80.2958" y="23.706140625"/>
+<vertex x="80.61486875" y="23.45021875"/>
+<vertex x="80.83056875" y="23.14516875"/>
+<vertex x="80.92028125" y="22.91033125"/>
+<vertex x="80.76185" y="22.360340625"/>
+<vertex x="80.44735" y="21.787"/>
+<vertex x="80.3127" y="21.413690625"/>
+<vertex x="80.209690625" y="20.79481875"/>
+<vertex x="80.04065" y="18.251359375"/>
+<vertex x="80.164190625" y="15.92771875"/>
+<vertex x="80.375990625" y="14.24213125"/>
+<vertex x="80.497309375" y="13.87451875"/>
+<vertex x="80.67076875" y="13.634159375"/>
+<vertex x="81.01411875" y="13.39836875"/>
+<vertex x="81.4223" y="13.36893125"/>
+<vertex x="81.912709375" y="13.548759375"/>
+<vertex x="82.502709375" y="13.94075"/>
+<vertex x="83.18593125" y="14.57953125"/>
+<vertex x="83.249059375" y="14.79481875"/>
+<vertex x="83.15673125" y="14.98906875"/>
+<vertex x="83.051059375" y="15.21"/>
+<vertex x="83.10653125" y="15.39498125"/>
+<vertex x="83.30526875" y="15.522059375"/>
+<vertex x="83.629409375" y="15.5693"/>
+<vertex x="84.03593125" y="15.637040625"/>
+<vertex x="84.32441875" y="15.83388125"/>
+<vertex x="84.5535" y="16.020740625"/>
+<vertex x="84.786140625" y="16.09846875"/>
+<vertex x="84.960309375" y="15.98436875"/>
+<vertex x="85.022009375" y="15.668290625"/>
+<vertex x="84.97075" y="15.18956875"/>
+<vertex x="84.805990625" y="14.58753125"/>
+<vertex x="84.569190625" y="14.0659"/>
+<vertex x="84.435440625" y="14.00523125"/>
+<vertex x="84.23881875" y="14.02585"/>
+<vertex x="83.90518125" y="14.00466875"/>
+<vertex x="83.627359375" y="13.70225"/>
+<vertex x="83.29673125" y="13.33408125"/>
+<vertex x="82.817140625" y="12.94808125"/>
+<vertex x="82.29808125" y="12.622309375"/>
+<vertex x="81.84903125" y="12.434809375"/>
+<vertex x="80.578259375" y="11.91075"/>
+<vertex x="79.82243125" y="11.59826875"/>
+<vertex x="79.321490625" y="11.468359375"/>
+<vertex x="78.86256875" y="11.57881875"/>
+<vertex x="78.207740625" y="11.84425"/>
+<vertex x="78.2077" y="11.84425"/>
+<vertex x="76.884790625" y="12.387940625"/>
+<vertex x="76.175040625" y="12.64775"/>
+<vertex x="75.636490625" y="12.927759375"/>
+<vertex x="75.24203125" y="13.245340625"/>
+<vertex x="74.96453125" y="13.617859375"/>
+<vertex x="74.69981875" y="14.007459375"/>
+<vertex x="74.618440625" y="14.021009375"/>
+<vertex x="74.545540625" y="13.9329"/>
+<vertex x="74.39065" y="13.78056875"/>
+<vertex x="74.187759375" y="13.717209375"/>
+<vertex x="73.982290625" y="13.8445"/>
+<vertex x="73.8049" y="14.21635"/>
+<vertex x="73.66051875" y="14.817790625"/>
+</polygon>
+</signal>
+<signal name="N$4">
+<polygon width="0.001" layer="1">
+<vertex x="8.79135" y="24.10718125"/>
+<vertex x="8.58693125" y="23.502809375"/>
+<vertex x="8.59448125" y="22.63363125"/>
+<vertex x="8.68096875" y="22.017490625"/>
+<vertex x="8.829540625" y="21.54136875"/>
+<vertex x="9.02733125" y="21.234359375"/>
+<vertex x="9.261459375" y="21.125559375"/>
+<vertex x="9.781190625" y="20.78656875"/>
+<vertex x="10.209040625" y="20.52455"/>
+<vertex x="10.726340625" y="20.538109375"/>
+<vertex x="11.22503125" y="20.67416875"/>
+<vertex x="11.63666875" y="20.906309375"/>
+<vertex x="11.97391875" y="21.24418125"/>
+<vertex x="12.24945" y="21.697409375"/>
+<vertex x="12.4574" y="22.33565"/>
+<vertex x="12.53043125" y="23.04243125"/>
+<vertex x="12.46775" y="23.71095"/>
+<vertex x="12.26855" y="24.2344"/>
+<vertex x="11.794659375" y="24.8915"/>
+<vertex x="11.368009375" y="25.26966875"/>
+<vertex x="10.911140625" y="25.41478125"/>
+<vertex x="10.3466" y="25.37273125"/>
+<vertex x="9.86191875" y="25.22583125"/>
+<vertex x="9.450909375" y="24.97388125"/>
+<vertex x="9.098940625" y="24.60496875"/>
+</polygon>
+</signal>
+<signal name="N$9">
+<polygon width="0.001" layer="1">
+<vertex x="20.19263125" y="22.201809375"/>
+<vertex x="20.1348" y="22.977640625"/>
+<vertex x="20.2416" y="23.99463125"/>
+<vertex x="20.37761875" y="24.390590625"/>
+<vertex x="20.572959375" y="24.71703125"/>
+<vertex x="20.8308" y="24.97806875"/>
+<vertex x="21.15431875" y="25.177840625"/>
+<vertex x="22.011109375" y="25.410109375"/>
+<vertex x="22.414740625" y="25.4505"/>
+<vertex x="22.68598125" y="25.41275"/>
+<vertex x="22.938340625" y="25.254309375"/>
+<vertex x="23.2853" y="24.93266875"/>
+<vertex x="23.78155" y="24.34093125"/>
+<vertex x="24.01728125" y="23.674259375"/>
+<vertex x="24.07481875" y="22.77148125"/>
+<vertex x="23.885090625" y="21.92961875"/>
+<vertex x="23.478609375" y="21.22771875"/>
+<vertex x="23.203640625" y="20.953959375"/>
+<vertex x="22.88591875" y="20.74481875"/>
+<vertex x="22.51326875" y="20.63176875"/>
+<vertex x="22.05635" y="20.6074"/>
+<vertex x="21.582309375" y="20.66903125"/>
+<vertex x="21.15825" y="20.813959375"/>
+<vertex x="20.69555" y="21.13861875"/>
+<vertex x="20.376609375" y="21.59501875"/>
+</polygon>
+</signal>
+<signal name="N$10">
+<polygon width="0.001" layer="1">
+<vertex x="31.677709375" y="22.14798125"/>
+<vertex x="31.5843" y="22.72921875"/>
+<vertex x="31.60703125" y="23.328209375"/>
+<vertex x="31.7479" y="23.911859375"/>
+<vertex x="32.00888125" y="24.447059375"/>
+<vertex x="32.391940625" y="24.9007"/>
+<vertex x="32.92486875" y="25.276759375"/>
+<vertex x="33.55003125" y="25.35888125"/>
+<vertex x="34.151809375" y="25.287190625"/>
+<vertex x="34.61378125" y="25.011509375"/>
+<vertex x="34.92885" y="24.694490625"/>
+<vertex x="35.18111875" y="24.33191875"/>
+<vertex x="35.48943125" y="23.50948125"/>
+<vertex x="35.52298125" y="22.622859375"/>
+<vertex x="35.4318" y="22.18006875"/>
+<vertex x="35.26601875" y="21.750740625"/>
+<vertex x="35.044659375" y="21.38081875"/>
+<vertex x="34.77728125" y="21.078840625"/>
+<vertex x="34.47153125" y="20.84745"/>
+<vertex x="34.13505" y="20.689290625"/>
+<vertex x="33.775509375" y="20.607009375"/>
+<vertex x="33.40055" y="20.603240625"/>
+<vertex x="33.01783125" y="20.68063125"/>
+<vertex x="32.634990625" y="20.84183125"/>
+<vertex x="32.205040625" y="21.17118125"/>
+<vertex x="31.88528125" y="21.6176"/>
+</polygon>
+</signal>
+<signal name="N$11">
+<polygon width="0.001" layer="1">
+<vertex x="43.00866875" y="22.62686875"/>
+<vertex x="43.00356875" y="23.2241"/>
+<vertex x="43.10541875" y="23.81063125"/>
+<vertex x="43.31126875" y="24.35053125"/>
+<vertex x="43.618209375" y="24.807890625"/>
+<vertex x="44.02328125" y="25.146790625"/>
+<vertex x="44.5172" y="25.32983125"/>
+<vertex x="45.0986" y="25.390009375"/>
+<vertex x="45.658909375" y="25.32758125"/>
+<vertex x="46.08953125" y="25.142790625"/>
+<vertex x="46.40563125" y="24.836059375"/>
+<vertex x="46.65835" y="24.447340625"/>
+<vertex x="46.84441875" y="23.997259375"/>
+<vertex x="46.96055" y="23.50648125"/>
+<vertex x="47.00346875" y="22.995640625"/>
+<vertex x="46.969890625" y="22.48538125"/>
+<vertex x="46.85655" y="21.996359375"/>
+<vertex x="46.66015" y="21.54921875"/>
+<vertex x="46.29076875" y="21.04231875"/>
+<vertex x="45.86431875" y="20.68668125"/>
+<vertex x="45.421490625" y="20.50735"/>
+<vertex x="45.00296875" y="20.52936875"/>
+<vertex x="45.00296875" y="20.529109375"/>
+<vertex x="44.5093" y="20.65286875"/>
+<vertex x="44.121040625" y="20.82591875"/>
+<vertex x="43.69501875" y="21.13015"/>
+<vertex x="43.35146875" y="21.54398125"/>
+<vertex x="43.123659375" y="22.054859375"/>
+</polygon>
+</signal>
+<signal name="N$12">
+<polygon width="0.001" layer="1">
+<vertex x="54.554409375" y="23.5428"/>
+<vertex x="54.516040625" y="22.98516875"/>
+<vertex x="54.593190625" y="22.38675"/>
+<vertex x="54.757259375" y="21.87718125"/>
+<vertex x="55.000740625" y="21.42235"/>
+<vertex x="55.30526875" y="21.049940625"/>
+<vertex x="55.652509375" y="20.78765"/>
+<vertex x="56.074440625" y="20.65163125"/>
+<vertex x="56.594709375" y="20.60828125"/>
+<vertex x="57.09771875" y="20.657009375"/>
+<vertex x="57.46785" y="20.7972"/>
+<vertex x="57.812709375" y="21.107659375"/>
+<vertex x="58.09168125" y="21.506609375"/>
+<vertex x="58.300409375" y="21.98623125"/>
+<vertex x="58.434559375" y="22.538690625"/>
+<vertex x="58.491090625" y="23.22435"/>
+<vertex x="58.40913125" y="23.80821875"/>
+<vertex x="58.1774" y="24.330009375"/>
+<vertex x="57.78465" y="24.82943125"/>
+<vertex x="57.271990625" y="25.26413125"/>
+<vertex x="56.727090625" y="25.35888125"/>
+<vertex x="56.17688125" y="25.29841875"/>
+<vertex x="55.6904" y="25.125040625"/>
+<vertex x="55.276290625" y="24.85076875"/>
+<vertex x="54.943159375" y="24.48761875"/>
+<vertex x="54.699659375" y="24.04763125"/>
+</polygon>
+</signal>
+<signal name="CONNECT">
+<polygon width="0.1524" layer="16">
+<vertex x="-6.35" y="46.355"/>
+<vertex x="-6.35" y="33.02"/>
+<vertex x="12.065" y="33.02"/>
+<vertex x="12.065" y="46.355"/>
+</polygon>
+<contactref element="U$1" pad="5"/>
+<wire x1="71.755" y1="32.445" x2="71.755" y2="38.735" width="0.1524" layer="16"/>
+<wire x1="71.755" y1="38.735" x2="10.16" y2="38.735" width="0.1524" layer="16"/>
+</signal>
+<signal name="N$13">
+<polygon width="0.001" layer="1" rank="0">
+<vertex x="20.2416" y="23.99463125"/>
+<vertex x="20.1348" y="22.977640625"/>
+<vertex x="20.19263125" y="22.201809375"/>
+<vertex x="20.376609375" y="21.59501875"/>
+<vertex x="20.69555" y="21.13861875"/>
+<vertex x="21.15825" y="20.813959375"/>
+<vertex x="21.582309375" y="20.66903125"/>
+<vertex x="22.05635" y="20.6074"/>
+<vertex x="22.51326875" y="20.63176875"/>
+<vertex x="22.88591875" y="20.74481875"/>
+<vertex x="23.203640625" y="20.953959375"/>
+<vertex x="23.478609375" y="21.22771875"/>
+<vertex x="23.885090625" y="21.92961875"/>
+<vertex x="24.07481875" y="22.77148125"/>
+<vertex x="24.01728125" y="23.674259375"/>
+<vertex x="23.78155" y="24.34093125"/>
+<vertex x="23.2853" y="24.93266875"/>
+<vertex x="22.938340625" y="25.254309375"/>
+<vertex x="22.68598125" y="25.41275"/>
+<vertex x="22.414740625" y="25.4505"/>
+<vertex x="22.011109375" y="25.410109375"/>
+<vertex x="21.15431875" y="25.177840625"/>
+<vertex x="20.8308" y="24.97806875"/>
+<vertex x="20.572959375" y="24.71703125"/>
+<vertex x="20.37761875" y="24.390590625"/>
+</polygon>
+</signal>
+<signal name="N$14">
+<polygon width="0.001" layer="1" rank="0">
+<vertex x="31.677709375" y="22.14798125"/>
+<vertex x="31.5843" y="22.72921875"/>
+<vertex x="31.60703125" y="23.328209375"/>
+<vertex x="31.7479" y="23.911859375"/>
+<vertex x="32.00888125" y="24.447059375"/>
+<vertex x="32.391940625" y="24.9007"/>
+<vertex x="32.92486875" y="25.276759375"/>
+<vertex x="33.55003125" y="25.35888125"/>
+<vertex x="34.151809375" y="25.287190625"/>
+<vertex x="34.61378125" y="25.011509375"/>
+<vertex x="34.92885" y="24.694490625"/>
+<vertex x="35.18111875" y="24.33191875"/>
+<vertex x="35.48943125" y="23.50948125"/>
+<vertex x="35.52298125" y="22.622859375"/>
+<vertex x="35.4318" y="22.18006875"/>
+<vertex x="35.26601875" y="21.750740625"/>
+<vertex x="35.044659375" y="21.38081875"/>
+<vertex x="34.77728125" y="21.078840625"/>
+<vertex x="34.47153125" y="20.84745"/>
+<vertex x="34.13505" y="20.689290625"/>
+<vertex x="33.775509375" y="20.607009375"/>
+<vertex x="33.40055" y="20.603240625"/>
+<vertex x="33.01783125" y="20.68063125"/>
+<vertex x="32.634990625" y="20.84183125"/>
+<vertex x="32.205040625" y="21.17118125"/>
+<vertex x="31.88528125" y="21.6176"/>
+</polygon>
+</signal>
+<signal name="N$15">
+<polygon width="0.001" layer="1" rank="0">
+<vertex x="43.00866875" y="22.62686875"/>
+<vertex x="43.00356875" y="23.2241"/>
+<vertex x="43.10541875" y="23.81063125"/>
+<vertex x="43.31126875" y="24.35053125"/>
+<vertex x="43.618209375" y="24.807890625"/>
+<vertex x="44.02328125" y="25.146790625"/>
+<vertex x="44.5172" y="25.32983125"/>
+<vertex x="45.0986" y="25.390009375"/>
+<vertex x="45.658909375" y="25.32758125"/>
+<vertex x="46.08953125" y="25.142790625"/>
+<vertex x="46.40563125" y="24.836059375"/>
+<vertex x="46.65835" y="24.447340625"/>
+<vertex x="46.84441875" y="23.997259375"/>
+<vertex x="46.96055" y="23.50648125"/>
+<vertex x="47.00346875" y="22.995640625"/>
+<vertex x="46.969890625" y="22.48538125"/>
+<vertex x="46.85655" y="21.996359375"/>
+<vertex x="46.66015" y="21.54921875"/>
+<vertex x="46.29076875" y="21.04231875"/>
+<vertex x="45.86431875" y="20.68668125"/>
+<vertex x="45.421490625" y="20.50735"/>
+<vertex x="45.00296875" y="20.52936875"/>
+<vertex x="45.00296875" y="20.529109375"/>
+<vertex x="44.5093" y="20.65286875"/>
+<vertex x="44.121040625" y="20.82591875"/>
+<vertex x="43.69501875" y="21.13015"/>
+<vertex x="43.35146875" y="21.54398125"/>
+<vertex x="43.123659375" y="22.054859375"/>
+</polygon>
+</signal>
+<signal name="N$16">
+<polygon width="0.001" layer="1" rank="0">
+<vertex x="54.554409375" y="23.5428"/>
+<vertex x="54.516040625" y="22.98516875"/>
+<vertex x="54.593190625" y="22.38675"/>
+<vertex x="54.757259375" y="21.87718125"/>
+<vertex x="55.000740625" y="21.42235"/>
+<vertex x="55.30526875" y="21.049940625"/>
+<vertex x="55.652509375" y="20.78765"/>
+<vertex x="56.074440625" y="20.65163125"/>
+<vertex x="56.594709375" y="20.60828125"/>
+<vertex x="57.09771875" y="20.657009375"/>
+<vertex x="57.46785" y="20.7972"/>
+<vertex x="57.812709375" y="21.107659375"/>
+<vertex x="58.09168125" y="21.506609375"/>
+<vertex x="58.300409375" y="21.98623125"/>
+<vertex x="58.434559375" y="22.538690625"/>
+<vertex x="58.491090625" y="23.22435"/>
+<vertex x="58.40913125" y="23.80821875"/>
+<vertex x="58.1774" y="24.330009375"/>
+<vertex x="57.78465" y="24.82943125"/>
+<vertex x="57.271990625" y="25.26413125"/>
+<vertex x="56.727090625" y="25.35888125"/>
+<vertex x="56.17688125" y="25.29841875"/>
+<vertex x="55.6904" y="25.125040625"/>
+<vertex x="55.276290625" y="24.85076875"/>
+<vertex x="54.943159375" y="24.48761875"/>
+<vertex x="54.699659375" y="24.04763125"/>
+</polygon>
+</signal>
+<signal name="N$17">
+<polygon width="0.001" layer="1" rank="0">
+<vertex x="8.79135" y="24.10718125"/>
+<vertex x="8.58693125" y="23.502809375"/>
+<vertex x="8.59448125" y="22.63363125"/>
+<vertex x="8.68096875" y="22.017490625"/>
+<vertex x="8.829540625" y="21.54136875"/>
+<vertex x="9.02733125" y="21.234359375"/>
+<vertex x="9.261459375" y="21.125559375"/>
+<vertex x="9.781190625" y="20.78656875"/>
+<vertex x="10.209040625" y="20.52455"/>
+<vertex x="10.726340625" y="20.538109375"/>
+<vertex x="11.22503125" y="20.67416875"/>
+<vertex x="11.63666875" y="20.906309375"/>
+<vertex x="11.97391875" y="21.24418125"/>
+<vertex x="12.24945" y="21.697409375"/>
+<vertex x="12.4574" y="22.33565"/>
+<vertex x="12.53043125" y="23.04243125"/>
+<vertex x="12.46775" y="23.71095"/>
+<vertex x="12.26855" y="24.2344"/>
+<vertex x="11.794659375" y="24.8915"/>
+<vertex x="11.368009375" y="25.26966875"/>
+<vertex x="10.911140625" y="25.41478125"/>
+<vertex x="10.3466" y="25.37273125"/>
+<vertex x="9.86191875" y="25.22583125"/>
+<vertex x="9.450909375" y="24.97388125"/>
+<vertex x="9.098940625" y="24.60496875"/>
+</polygon>
+</signal>
+</signals>
+<mfgpreviewcolors>
+<mfgpreviewcolor name="soldermaskcolor" color="0xC8008000"/>
+<mfgpreviewcolor name="silkscreencolor" color="0xFFFEFEFE"/>
+<mfgpreviewcolor name="backgroundcolor" color="0xFF282828"/>
+<mfgpreviewcolor name="coppercolor" color="0xFFFFBF00"/>
+<mfgpreviewcolor name="substratecolor" color="0xFF786E46"/>
+</mfgpreviewcolors>
+</board>
+</drawing>
+<compatibility>
+<note version="8.2" severity="warning">
+Since Version 8.2, EAGLE supports online libraries. The ids
+of those online libraries will not be understood (or retained)
+with this version.
+</note>
+<note version="8.3" severity="warning">
+Since Version 8.3, EAGLE supports URNs for individual library
+assets (packages, symbols, and devices). The URNs of those assets
+will not be understood (or retained) with this version.
+</note>
+<note version="8.3" severity="warning">
+Since Version 8.3, EAGLE supports the association of 3D packages
+with devices in libraries, schematics, and board files. Those 3D
+packages will not be understood (or retained) with this version.
+</note>
+</compatibility>
+</eagle>
